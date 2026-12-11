@@ -568,3 +568,39 @@
 
 - 未執行：需要實體相機，以及在已知距離拍攝模型車或實車，無法在實驗室主機上以程式完成。
 - 拍攝完成後，可直接用 `cadfds_gpu.py`、`scripts/m4_auto_mask_*.py` 的流程處理。
+
+## 補充 T｜CARLA 連續序列（Demo C-J1／C-L1／C-B1／C-M1）與 GUI 錄影（C-G1、issue #7）（2026-12-12）
+
+**資料**：`scripts/gen_continuous.py`（CARLA 0.10 Town10HD，需先啟動 server）重新渲染 5 段連續序列，30 fps。相機設定與資料集相同（40 mm、f/1.4＋f/22、對焦 15 m、2048×1536、histogram 曝光、相機高 0.8 m，S5 改 0.35 m）。目標是消防車，每個 tick 以 set_transform 平移；量測相機的動態模糊關閉（資料集的目標是靜止的）。遮罩用 CARLA 實例分割（畫面中央三分之一內像素最多的車）。另外有側面與俯視觀察相機（不參與量測）。原始影格在 `<DATA>/continuous/S*/`（約 15 GB，不上傳）。
+
+**推論**：`HF_HUB_OFFLINE=1 ../.venv/Scripts/python.exe scripts/eval_continuous.py` 逐幀計算。CA-DFDS 用 GPU 版 CIECAM02 加論文權重；STMAP 用 f/1.4＋f/22；UniDepthV2 和 Depth Pro 取遮罩內中位數再做線性校正。**全部沿用 `results/calibration_methods.json` 的既有校正曲線**（白＋灰＋黑校正集），沒有針對連續序列重新校正。這組資料與 480 張評測集不同，兩邊的數字不要混在一起比較。
+
+| 序列 | 幀數 | 距離 (m) | RMSE：CA-DFDS | UniDepthV2 | STMAP | Depth Pro | ≤ 3.7 m（CA／Uni／ST／DP） | > 3.7 m（CA／Uni／ST／DP） |
+|---|---|---|---|---|---|---|---|---|
+| S1 接近（紅） | 300 | 1.2–6.7 | **0.332** | 0.335 | 0.380 | 0.355 | **0.155**／0.440／0.406／0.448 | 0.432／**0.202**／0.356／0.244 |
+| S2 往返（綠） | 480 | 1.2–6.7 | **0.248** | 0.571 | 0.592 | 0.265 | **0.099**／0.745／0.754／0.314 | 0.328／0.348／0.394／**0.211** |
+| S3 四色（紅綠藍黃，皆未參與校正） | 360 | 1.2–6.7 | 0.354 | **0.340** | 0.443 | 0.375 | **0.138**／0.459／0.406／0.460 | 0.468／**0.181**／0.473／0.279 |
+| S4 停車場（兩側停車） | 240 | 1.5–6.7 | **0.292** | 0.562 | 0.300 | 0.523 | 0.234／0.770／**0.190**／0.341 | 0.333／**0.300**／0.366／0.635 |
+| S5 AGV 低視角（相機 0.35 m） | 300 | 1.2–3.0 | 1.246 | 0.528 | 4.205 | **0.264** | 同左 | — |
+
+- S3 各色 CA-DFDS RMSE：紅 0.414、綠 0.319、藍 0.337、黃 0.340 m。
+- 結論與 480 張評測一致：**近距離（≤ 3.7 m）CA-DFDS 最準，遠距離深度模型較準**。
+- S5 失敗：校正時相機高 0.8 m，S5 改成 0.35 m 後車身在畫面中的位置和紋理都不同，CA-DFDS 與 STMAP 偏差很大。這代表改變相機安裝高度後需要重新校正，已列為失敗案例，不是可宣稱的應用結果。
+- 計時：CA-DFDS 每幀中位數 31.5–35.9 ms（RTX 5080，GPU CIECAM02 float64，只算遮罩外接框的裁切，不含讀檔與遮罩）。同條件下 UniDepthV2 27–29 ms、Depth Pro 259–280 ms。C-M1 的 73 ms 是全圖加讀檔，量測條件不同。
+- 影片：`scripts/make_continuous_assets.py` 在 `results/demo/C-J1_continuous/S1–S3`、`C-L1_applications/S4–S5` 產生以下檔案：
+  - `video.mp4`：三聯畫面、側面＋俯視、角落每幀時間、片尾 RMSE 卡
+  - `compare.mp4`：1×4 同步比較、逐幀誤差曲線
+  - `*_short.mp4`、`poster.jpg`、`keyframes/`、`per_frame.csv`、`summary.json`
+  - `C-B1_camera_setup/camera_views.mp4`：相機視角＋側面＋俯視，地面 1–7 m 刻度依記錄的相機幾何投影，並標出測距端點（車尾）
+
+**GUI 錄影（C-G1／issue #7）**：`gui_new_v3.py` 新增 `--theme light`（淺色版）、`--video-gt`（影片每格的真實距離）和 `--demo-record`（自動操作並錄影，只擷取 GUI 視窗）。
+
+- `results/demo/C-G1_gui/gui_v3_walkthrough.mp4`：57.6 s。GUI 實際估測，紅色車：1.7 m → 1.43、3.7 m → 3.53、6.2 m → 5.59 m（自動遮罩）。影片模式使用 S1 的無損 MP4，已驗證逐格與 PNG 相同。
+- `results/gui_v3_light_{near_1.7m,mid_3.7m,far_6.2m}.png`：淺色版截圖。
+
+**網頁補充（回覆 CA-DFDS repo `gradio_demo/LAB_CAPTURE_REQUEST.md`）**：輸出到 `CA-DFDS/docs/web_demo_supplement/`。
+
+- `scripts/export_web_supplement.py`：
+  - 48 個樣本的手繪遮罩全部找到並配對（四色遮罩逐位元組相同，影像位移 < 0.4 px）。
+  - 通道權重互動展示使用每個樣本的 3×3 共變異矩陣，σ(w) 是精確值。以原權重重算的 σ 與特徵檔差 0。
+- `scripts/make_web_clips.py`：輸出 3 段 720p 短片。

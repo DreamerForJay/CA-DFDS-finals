@@ -1,5 +1,21 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜補齊 Demo 素材：CARLA 連續序列、GUI 錄影、網頁補充（遮罩盤點、通道權重互動、短片）
+
+執行者：Claude（實驗室主機）
+
+- **CARLA 連續序列（C-J1／C-L1／C-B1 ②③／C-M1）**：新增 `scripts/gen_continuous.py`，以和資料集相同的相機重新渲染 S1 接近、S2 往返、S3 四色、S4 停車場、S5 AGV 低視角（30 fps，共 1680 幀，含實例分割遮罩與側面／俯視觀察相機）。`scripts/eval_continuous.py` 逐幀算四方法，沿用既有校正曲線。`scripts/make_continuous_assets.py` 產生三聯畫面、1×4 比較、逐幀誤差曲線、片尾 RMSE 卡、角落 GPU 計時和 `camera_views.mp4`。結果見 RESULTS 補充 T：≤ 3.7 m 時 CA-DFDS 最準；S5 因相機高度與校正不同而失敗，如實列出。
+- **GUI（C-G1、issue #7）**：`gui_new_v3.py` 新增 `--theme light`、`--video-gt`、`--demo-record`（自動操作並只擷取 GUI 視窗錄影）。產出 `results/demo/C-G1_gui/gui_v3_walkthrough.mp4`（57.6 s）和 `results/gui_v3_light_*.png`。
+- **網頁補充（CA-DFDS repo `gradio_demo/LAB_CAPTURE_REQUEST.md`）**：新增 `scripts/export_web_supplement.py`、`scripts/make_web_clips.py`，輸出到 `CA-DFDS/docs/web_demo_supplement/`：
+  - 48 個樣本的手繪遮罩盤點與匯出，48／48 配對成功。
+  - CIECAM02 通道權重互動頁：用 3×3 共變異矩陣精確計算 σ(w)，以原權重重現差 0。
+  - 3 段 720p 短片：操作、架設、使用。
+- `scripts/export_web_assets.py`：
+  - 加入 C-G1、C-J1、C-L1、`camera_views_short.mp4`。
+  - 改為只替換自己列出的資料夾，避免刪掉網頁 repo 中他人新增的 `assets/demo/scenario_replays/`。
+- 網頁 repo 本機原有未提交的舊草稿（`docs/index.html`、`docs/demo/`，與 GitHub 上較新的版本不同）已用 `git stash` 保存（`lab-host local drafts before pulling 2026-12-12`），沒有刪除。
+- 文件：`docs/DEMO_ASSETS.md` 狀態、`results/demo/README.md`、`RESULTS.md` 補充 T、`AGENTS.md`。
+
 ## 2026-11-18｜本機研究專案頁改版
 
 執行者：Codex

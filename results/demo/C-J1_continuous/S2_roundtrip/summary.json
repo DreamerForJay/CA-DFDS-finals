@@ -1,0 +1,57 @@
+{
+  "scenario": "S2_roundtrip",
+  "title": "roundtrip",
+  "frames": 480,
+  "frames_evaluated": 480,
+  "fps": 30,
+  "duration_s": 16.0,
+  "gt_range_m": [
+    1.199,
+    6.698
+  ],
+  "colors": [
+    "green"
+  ],
+  "cam_z_m": 0.8,
+  "side_cars": [],
+  "rmse_m": {
+    "cadfds": 0.2479,
+    "stmap": 0.5916,
+    "unidepth": 0.5707,
+    "depthpro": 0.2646
+  },
+  "mae_m": {
+    "cadfds": 0.1934,
+    "stmap": 0.4118,
+    "unidepth": 0.4685,
+    "depthpro": 0.2239
+  },
+  "rmse_by_color_m": {
+    "green": {
+      "cadfds": 0.2479,
+      "stmap": 0.5916,
+      "unidepth": 0.5707,
+      "depthpro": 0.2646
+    }
+  },
+  "rmse_le_3_7m": {
+    "cadfds": 0.0993,
+    "stmap": 0.7541,
+    "unidepth": 0.7452,
+    "depthpro": 0.3143
+  },
+  "rmse_gt_3_7m": {
+    "cadfds": 0.3277,
+    "stmap": 0.3942,
+    "unidepth": 0.3484,
+    "depthpro": 0.2108
+  },
+  "cadfds_ms_median": 35.85,
+  "deep_ms_median": {
+    "unidepth": 26.9,
+    "depthpro": 280.0
+  },
+  "calibration": "results/calibration_methods.json (opt, stmap, unidepth_lin, depthpro_lin; white+gray+black calibration set, not refitted)",
+  "source": "<DATA>/continuous/S2_roundtrip (scripts/gen_continuous.py), meta.json copied here",
+  "hardware": "NVIDIA GeForce RTX 5080"
+}

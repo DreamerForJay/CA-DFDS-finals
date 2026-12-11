@@ -1,0 +1,57 @@
+{
+  "scenario": "S1_approach",
+  "title": "approach",
+  "frames": 300,
+  "frames_evaluated": 300,
+  "fps": 30,
+  "duration_s": 10.0,
+  "gt_range_m": [
+    1.199,
+    6.698
+  ],
+  "colors": [
+    "red"
+  ],
+  "cam_z_m": 0.8,
+  "side_cars": [],
+  "rmse_m": {
+    "cadfds": 0.3319,
+    "stmap": 0.3804,
+    "unidepth": 0.3354,
+    "depthpro": 0.355
+  },
+  "mae_m": {
+    "cadfds": 0.2678,
+    "stmap": 0.3157,
+    "unidepth": 0.2656,
+    "depthpro": 0.2753
+  },
+  "rmse_by_color_m": {
+    "red": {
+      "cadfds": 0.3319,
+      "stmap": 0.3804,
+      "unidepth": 0.3354,
+      "depthpro": 0.355
+    }
+  },
+  "rmse_le_3_7m": {
+    "cadfds": 0.1549,
+    "stmap": 0.4057,
+    "unidepth": 0.4398,
+    "depthpro": 0.4483
+  },
+  "rmse_gt_3_7m": {
+    "cadfds": 0.4319,
+    "stmap": 0.3565,
+    "unidepth": 0.2017,
+    "depthpro": 0.244
+  },
+  "cadfds_ms_median": 34.14,
+  "deep_ms_median": {
+    "unidepth": 28.5,
+    "depthpro": 261.3
+  },
+  "calibration": "results/calibration_methods.json (opt, stmap, unidepth_lin, depthpro_lin; white+gray+black calibration set, not refitted)",
+  "source": "<DATA>/continuous/S1_approach (scripts/gen_continuous.py), meta.json copied here",
+  "hardware": "NVIDIA GeForce RTX 5080"
+}

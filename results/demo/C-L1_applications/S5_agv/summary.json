@@ -1,0 +1,57 @@
+{
+  "scenario": "S5_agv",
+  "title": "agv",
+  "frames": 300,
+  "frames_evaluated": 300,
+  "fps": 30,
+  "duration_s": 10.0,
+  "gt_range_m": [
+    1.199,
+    2.998
+  ],
+  "colors": [
+    "red"
+  ],
+  "cam_z_m": 0.35,
+  "side_cars": [],
+  "rmse_m": {
+    "cadfds": 1.2456,
+    "stmap": 4.2047,
+    "unidepth": 0.528,
+    "depthpro": 0.264
+  },
+  "mae_m": {
+    "cadfds": 1.1709,
+    "stmap": 4.0957,
+    "unidepth": 0.4639,
+    "depthpro": 0.2294
+  },
+  "rmse_by_color_m": {
+    "red": {
+      "cadfds": 1.2456,
+      "stmap": 4.2047,
+      "unidepth": 0.528,
+      "depthpro": 0.264
+    }
+  },
+  "rmse_le_3_7m": {
+    "cadfds": 1.2456,
+    "stmap": 4.2047,
+    "unidepth": 0.528,
+    "depthpro": 0.264
+  },
+  "rmse_gt_3_7m": {
+    "cadfds": null,
+    "stmap": null,
+    "unidepth": null,
+    "depthpro": null
+  },
+  "cadfds_ms_median": 35.47,
+  "deep_ms_median": {
+    "unidepth": 28.4,
+    "depthpro": 260.2
+  },
+  "calibration": "results/calibration_methods.json (opt, stmap, unidepth_lin, depthpro_lin; white+gray+black calibration set, not refitted)",
+  "source": "<DATA>/continuous/S5_agv (scripts/gen_continuous.py), meta.json copied here",
+  "hardware": "NVIDIA GeForce RTX 5080"
+}

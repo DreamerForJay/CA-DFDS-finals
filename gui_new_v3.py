@@ -33,22 +33,34 @@ ap.add_argument('--mode', choices=['auto', 'dataset', 'box', 'paint'])
 ap.add_argument('--frame', type=int, default=0)
 ap.add_argument('--screenshot')
 ap.add_argument('--no-deep', action='store_true', help='不啟動 GPU 模型')
+ap.add_argument('--theme', choices=['dark', 'light'], default='dark', help='light = 淺色版（投影用）')
+ap.add_argument('--video-gt', help='影片每格真實距離 CSV（欄位 frame, gt_m；如 gen_continuous.py 的 frames.csv）')
+ap.add_argument('--demo-record', help='自動操作示範並錄影（只擷取本視窗，PrintWindow）→ 輸出 mp4')
+ap.add_argument('--demo-video', help='--demo-record 最後一段使用的影片')
 A = ap.parse_args()
 
 # ---------------- 外觀 ----------------
 BG, HEADER, CARD, CARD2, LINE = '#0f1626', '#0a101d', '#18223a', '#202c49', '#2c3a5e'
 FG, MUTED, DIM = '#e8edf5', '#9aa8bf', '#6b7891'
 ACCENT, GOOD, WARN, BAD = '#f5b700', '#5ad08a', '#ffb454', '#ff6b6b'
+ON_ACC, ACC_HI, CANVAS_BG, GT_LINE = '#10172a', '#ffd24d', '#05080f', '#ffffff'
+MCOL = {'reopt5': '#ff8c42', 'jonly': '#e9c46a', 'gray': '#a3acb9', 'unidepth': '#38bdf8', 'depthpro': '#c084fc'}
+if A.theme == 'light':      # 淺色版：白底、本研究紅色 #B03A2E（與簡報圖表規格一致）
+    BG, HEADER, CARD, CARD2, LINE = '#f3f5f9', '#ffffff', '#ffffff', '#e7ebf2', '#d3d9e4'
+    FG, MUTED, DIM = '#1b2333', '#4f5d75', '#7d889b'
+    ACCENT, GOOD, WARN, BAD = '#B03A2E', '#1e8449', '#b9770e', '#c0392b'
+    ON_ACC, ACC_HI, CANVAS_BG, GT_LINE = '#ffffff', '#c85a4e', '#e6eaf0', '#1b2333'
+    MCOL = {'reopt5': '#d35400', 'jonly': '#9a7d0a', 'gray': '#6c757d', 'unidepth': '#1f77b4', 'depthpro': '#7d3c98'}
 UI, NUM = 'Microsoft JhengHei UI', 'Segoe UI'
 
 # key, 名稱, 顏色, 類型, 簡短說明（滑鼠移上去才顯示；主方法另有完整說明卡）
 METHODS = [
     ('opt',      'CA-DFDS（本研究）',   ACCENT,    'cadfds', ''),
-    ('reopt5',   'CA-DFDS 重新最佳化',  '#ff8c42', 'cadfds', '同一流程，權重改為 2026-11-15 以式 (5) 重新最佳化的 (0.9434, 0.0566, 0)'),
-    ('jonly',    'CA-DFDS 只用 J',      '#e9c46a', 'cadfds', '消融對照：權重 (1, 0, 0)，只用 CIECAM02 明度 J，不用色度'),
-    ('gray',     '灰階 DFD',            '#a3acb9', 'gray',   '傳統基準：灰階影像的拉普拉斯清晰度，沒有色彩資訊'),
-    ('unidepth', 'UniDepth V2',         '#38bdf8', 'deep',   '他人方法：單張影像深度學習模型（ViT-S，官方權重），取遮罩內深度中位數'),
-    ('depthpro', 'ML-Depth-Pro',        '#c084fc', 'deep',   '他人方法：Apple 單張影像深度學習模型（官方權重），取遮罩內深度中位數'),
+    ('reopt5',   'CA-DFDS 重新最佳化',  MCOL['reopt5'], 'cadfds', '同一流程，權重改為 2026-11-15 以式 (5) 重新最佳化的 (0.9434, 0.0566, 0)'),
+    ('jonly',    'CA-DFDS 只用 J',      MCOL['jonly'], 'cadfds', '消融對照：權重 (1, 0, 0)，只用 CIECAM02 明度 J，不用色度'),
+    ('gray',     '灰階 DFD',            MCOL['gray'], 'gray',   '傳統基準：灰階影像的拉普拉斯清晰度，沒有色彩資訊'),
+    ('unidepth', 'UniDepth V2',         MCOL['unidepth'], 'deep',   '他人方法：單張影像深度學習模型（ViT-S，官方權重），取遮罩內深度中位數'),
+    ('depthpro', 'ML-Depth-Pro',        MCOL['depthpro'], 'deep',   '他人方法：Apple 單張影像深度學習模型（官方權重），取遮罩內深度中位數'),
 ]
 MAIN_DESC = ('單張 f/1.4、對焦 15 m 影像 → 車輛遮罩 → CIECAM02 色彩空間（明度 J、色度 a_c、b_c）'
              '→ 各通道拉普拉斯加權 (0.8136, 0.1782, 0.0081) → 遮罩內標準差 σ → 二次校正曲線 → 距離')
@@ -90,6 +102,12 @@ def dataset_mask_path(img_path):
     if 'training' in img_path.lower():
         dirs.insert(0, os.path.join(os.path.dirname(os.path.dirname(ds)), 'Training_dataset_mask'))
     return C.find_mask(dirs, t), dirs[0]
+
+
+VIDEO_GT = {}
+if A.video_gt and os.path.exists(A.video_gt):
+    import csv as _csv
+    VIDEO_GT = {int(r['frame']): float(r['gt_m']) for r in _csv.DictReader(open(A.video_gt, encoding='utf-8-sig'))}
 
 
 def mask_bbox(m):
@@ -181,8 +199,8 @@ class App:
 
     def B(s, parent, text, cmd, primary=False, **kw):
         b = tk.Button(parent, text=text, command=cmd, font=(UI, 10, 'bold' if primary else 'normal'),
-                      bg=ACCENT if primary else CARD2, fg='#10172a' if primary else FG,
-                      activebackground='#ffd24d' if primary else LINE, activeforeground='#10172a' if primary else FG,
+                      bg=ACCENT if primary else CARD2, fg=ON_ACC if primary else FG,
+                      activebackground=ACC_HI if primary else LINE, activeforeground=ON_ACC if primary else FG,
                       relief='flat', bd=0, padx=10, pady=5, cursor='hand2', **kw)
         return b
 
@@ -191,7 +209,7 @@ class App:
         f.pack(fill='x', pady=(0, 10))
         h = tk.Frame(f, bg=CARD); h.pack(fill='x', padx=12, pady=(10, 6))
         if step:
-            s.L(h, f' {step} ', 10, fg='#10172a', bold=True, bg=ACCENT).pack(side='left', padx=(0, 8))
+            s.L(h, f' {step} ', 10, fg=ON_ACC, bold=True, bg=ACCENT).pack(side='left', padx=(0, 8))
         s.L(h, title, 11, bold=True).pack(side='left')
         body = tk.Frame(f, bg=CARD); body.pack(fill='x', padx=12, pady=(0, 12))
         return body
@@ -209,7 +227,7 @@ class App:
         # ---- 頁首 ----
         hd = tk.Frame(r, bg=HEADER, height=54); hd.pack(fill='x'); hd.pack_propagate(False)
         s.L(hd, 'CA-DFDS', 17, fg=ACCENT, bold=True, font=NUM).pack(side='left', padx=(18, 8))
-        s.L(hd, '新版 v3', 10, fg='#10172a', bold=True, bg=ACCENT).pack(side='left', padx=(0, 10))
+        s.L(hd, '新版 v3', 10, fg=ON_ACC, bold=True, bg=ACCENT).pack(side='left', padx=(0, 10))
         s.L(hd, '色彩感知單眼失焦車距估測 · 方法比較 Demo', 12, fg=FG).pack(side='left')
         s.hw_gpu = s.L(hd, 'GPU 偵測中…', 9, fg=MUTED); s.hw_gpu.pack(side='right', padx=(6, 18))
         s.gpu_dot = s.L(hd, '●', 12, fg=WARN); s.gpu_dot.pack(side='right')
@@ -275,7 +293,7 @@ class App:
         s.maskl = s.L(b, '', 9, fg=MUTED, anchor='w', justify='left', wraplength=300); s.maskl.pack(fill='x', pady=(8, 0))
         # ③ 估測
         b = s.card(p, '估測', '3')
-        tk.Button(b, text='估測距離　Enter', command=s.run, font=(UI, 12, 'bold'), bg=ACCENT, fg='#10172a', activebackground='#ffd24d',
+        tk.Button(b, text='估測距離　Enter', command=s.run, font=(UI, 12, 'bold'), bg=ACCENT, fg=ON_ACC, activebackground=ACC_HI,
                   relief='flat', bd=0, pady=7, cursor='hand2').pack(fill='x')
         o = tk.Frame(b, bg=CARD); o.pack(fill='x', pady=(8, 0))
         for var, t in [(s.autorun, '換圖／改遮罩時自動估測'), (s.deepcal, '深度模型套用線性校正（公平比較）')]:
@@ -286,7 +304,7 @@ class App:
         top = tk.Frame(p, bg=CARD); top.pack(fill='x', padx=12, pady=(10, 4))
         s.title = s.L(top, '請選擇影像', 10, fg=MUTED, anchor='w'); s.title.pack(side='left', fill='x', expand=True)
         s.gtl = s.L(top, '', 12, fg=FG, bold=True); s.gtl.pack(side='right')
-        s.cv = tk.Canvas(p, bg='#05080f', highlightthickness=0, cursor='crosshair'); s.cv.pack(fill='both', expand=True, padx=12, pady=(0, 12))
+        s.cv = tk.Canvas(p, bg=CANVAS_BG, highlightthickness=0, cursor='crosshair'); s.cv.pack(fill='both', expand=True, padx=12, pady=(0, 12))
         s.cv.bind('<Configure>', lambda e: s.show())
         s.cv.bind('<ButtonPress-1>', s._press); s.cv.bind('<B1-Motion>', s._drag); s.cv.bind('<ButtonRelease-1>', s._release)
         s.cv.bind('<B3-Motion>', lambda e: s._paint(e, 0)); s.cv.bind('<Button-3>', lambda e: s._paint(e, 0))
@@ -383,7 +401,7 @@ class App:
     def _set_src(s, v, load=True):
         s.src.set(v)
         for k, bt in s.seg_btns.items():
-            bt.config(bg=ACCENT if k == v else CARD2, fg='#10172a' if k == v else FG, activebackground=ACCENT if k == v else LINE)
+            bt.config(bg=ACCENT if k == v else CARD2, fg=ON_ACC if k == v else FG, activebackground=ACCENT if k == v else LINE)
         for k, f in s.src_frames.items():
             f.pack_forget()
         s.src_frames[v].pack(fill='x')
@@ -492,7 +510,7 @@ class App:
         s.img, s.path = img, path; s.job += 1; s.res = {}; s.t_start = None; s.timing = {}
         s.timer.config(text=''); s._show_timing()
         s.title.config(text=title)
-        g = gt_of(path); s.gtl.config(text=f'真實距離 {g:.2f} m' if g else '')
+        g = s._gt(); s.gtl.config(text=f'真實距離 {g:.2f} m' if g else '')
         mp, _ = dataset_mask_path(path) if path else (None, None)
         s.ref_mask = C.load_mask(mp, img.shape) if mp else None; s.ref_mask_path = mp
 
@@ -784,17 +802,23 @@ class App:
             if editable or s.mode.get() == 'auto':
                 xm, ym, h = (x0 + x1) / 2, (y0 + y1) / 2, s.HANDLE
                 for hx, hy in [(x0, y0), (x1, y0), (x0, y1), (x1, y1), (xm, y0), (xm, y1), (x0, ym), (x1, ym)]:
-                    c.create_rectangle(hx - h / 2, hy - h / 2, hx + h / 2, hy + h / 2, fill=ACCENT, outline='#10172a')
+                    c.create_rectangle(hx - h / 2, hy - h / 2, hx + h / 2, hy + h / 2, fill=ACCENT, outline=ON_ACC)
             s._box_label(x0, y0, x1, y1)
 
     def _box_label(s, x0, y0, x1, y1):
         r = s.res.get('opt')
         if not r or 'est' not in r:
             return
-        g = gt_of(s.path); txt = f'CA-DFDS  {r["est"]:.2f} m' + (f'   誤差 {r["est"] - g:+.2f}' if g else '')
+        g = s._gt(); txt = f'CA-DFDS  {r["est"]:.2f} m' + (f'   誤差 {r["est"] - g:+.2f}' if g else '')
         tw = 9 * len(txt) + 20; bx = min(max(x0, 4), s.cv.winfo_width() - tw - 4); by = y0 - 30 if y0 > 34 else y0 + 4
         s.cv.create_rectangle(bx, by, bx + tw, by + 26, fill=ACCENT, outline='')
-        s.cv.create_text(bx + 10, by + 13, text=txt, fill='#10172a', anchor='w', font=(UI, 11, 'bold'))
+        s.cv.create_text(bx + 10, by + 13, text=txt, fill=ON_ACC, anchor='w', font=(UI, 11, 'bold'))
+
+    def _gt(s):
+        g = gt_of(s.path)
+        if g is None and s.path is None and s.video and VIDEO_GT:
+            g = VIDEO_GT.get(s.video['idx'])
+        return g
 
     def _est(s, k):
         """回傳要顯示的估測值：深度模型依設定套用線性校正。"""
@@ -806,7 +830,7 @@ class App:
         return r['est']
 
     def _draw_line(s):
-        c = s.line; c.delete('all'); W = c.winfo_width(); g = gt_of(s.path)
+        c = s.line; c.delete('all'); W = c.winfo_width(); g = s._gt()
         vals = [v for v in (s._est(k) for k, *_ in METHODS) if v is not None] + ([g] if g else [])
         lo, hi = 0.0, max(8.0, np.ceil(max(vals)) if vals else 8.0)
         L, R = 130, W - 24
@@ -816,7 +840,7 @@ class App:
         for v in range(int(lo), int(hi) + 1):
             c.create_line(X(v), ya - 3, X(v), ya + 3, fill=DIM); c.create_text(X(v), ya + 12, text=f'{v} m', fill=DIM, font=(NUM, 8))
         if g:
-            c.create_line(X(g), 2, X(g), ya, fill='#ffffff', width=2, dash=(4, 2))
+            c.create_line(X(g), 2, X(g), ya, fill=GT_LINE, width=2, dash=(4, 2))
         for i, (k, name, col, *_) in enumerate(METHODS):
             y = 10 + i * 19
             c.create_text(L - 8, y, text=name, fill=col, anchor='e', font=(UI, 9, 'bold' if k == 'opt' else 'normal'))
@@ -827,7 +851,7 @@ class App:
             if g:
                 c.create_line(X(g), y, x, y, fill=col, width=3)
             rad = 7 if k == 'opt' else 5
-            c.create_oval(x - rad, y - rad, x + rad, y + rad, fill=col, outline='#ffffff' if k == 'opt' else col, width=2)
+            c.create_oval(x - rad, y - rad, x + rad, y + rad, fill=col, outline=GT_LINE if k == 'opt' else col, width=2)
             right = (e >= g if g else True) and x < R - 50     # left of the true value → label goes on the left so it doesn't cover the white line
             c.create_text(x + (11 if right else -11), y, text=f'{e:.2f}', fill=col, anchor='w' if right else 'e', font=(NUM, 9, 'bold'))
 
@@ -838,7 +862,7 @@ class App:
     def _refresh_table(s):
         if not hasattr(s, 'cells'):
             return
-        g = gt_of(s.path); errs = {}
+        g = s._gt(); errs = {}
         for k, row in s.cells.items():
             e = s._est(k); r = s.res.get(k, {})
             rk = k + '_lin' if k in ('unidepth', 'depthpro') and s.deepcal.get() and k + '_lin' in CAL else k
@@ -968,6 +992,116 @@ def grab_window(root):
         return ImageGrab.grab((x, y, x + root.winfo_width(), y + root.winfo_height()), all_screens=True)
 
 
+class DemoRecorder:
+    """--demo-record：自動操作 GUI 並錄影（DEMO_ASSETS C-G1／C-M1）。只擷取本視窗（grab_window = PrintWindow），
+    不會拍到桌面其他視窗。畫面 10 fps 擷取 → ffmpeg 輸出 1920×1080、30 fps、H.264；每段上方加一行字幕。"""
+    FPS = 10
+
+    def __init__(s, root, app):
+        s.root, s.app, s.frames, s.caption = root, app, 0, ''
+        ff = os.environ.get('CADFDS_FFMPEG', os.path.join(ROOT, 'logs', 'bin', 'ffmpeg.exe'))
+        s.enc = subprocess.Popen([ff, '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080',
+                                  '-r', str(s.FPS), '-i', '-', '-r', '30', '-c:v', 'libx264', '-crf', '23', '-pix_fmt', 'yuv420p',
+                                  '-movflags', '+faststart', A.demo_record], stdin=subprocess.PIPE)
+        s.log = []          # (time_s, caption, CA-DFDS estimate, GT, CA-DFDS ms)
+        from PIL import ImageFont
+        try:
+            s.font = ImageFont.truetype('msjhbd.ttc', 30); s.font_big = ImageFont.truetype('msjhbd.ttc', 64)
+        except Exception:
+            s.font = s.font_big = ImageFont.load_default()
+
+    def busy(s):
+        a = s.app
+        need = {m[0] for m in METHODS if m[3] != 'deep' or not A.no_deep}
+        return (not a.worker.ready and not A.no_deep) or a.t_start is not None or a.img is None or not need <= set(a.res)
+
+    def compose(s, im, title=None):
+        from PIL import ImageDraw
+        cv = Image.new('RGB', (1920, 1080), BG)
+        if title is None:
+            im = im.copy(); im.thumbnail((1920, 1080 - 64))
+            cv.paste(im, ((1920 - im.width) // 2, 64))
+            d = ImageDraw.Draw(cv); d.rectangle([0, 0, 1920, 64], fill=ACCENT)
+            d.text((24, 12), s.caption, font=s.font, fill=ON_ACC)
+        else:
+            d = ImageDraw.Draw(cv)
+            d.text((960, 470), title[0], font=s.font_big, fill=ACCENT, anchor='mm')
+            d.text((960, 570), title[1], font=s.font, fill=FG, anchor='mm')
+        return cv
+
+    def write(s, img, n=1):
+        b = img.tobytes()
+        for _ in range(n):
+            s.enc.stdin.write(b); s.frames += 1
+
+    def grab(s):
+        s.root.update()
+        s.write(s.compose(grab_window(s.root)))
+        a = s.app; e = a._est('opt'); r = a.res.get('opt', {})
+        s.log.append(dict(time_s=round(s.frames / s.FPS, 2), caption=s.caption, cadfds_m=None if e is None else round(e, 4),
+                          gt_m=a._gt(), cadfds_ms=r.get('ms'), video_frame=a.video['idx'] if a.video else None))
+
+    # ---- 腳本：每步 (說明, 動作, 等待結果後停留秒數) ----
+    def steps(s):
+        a = s.app
+        def ds(color, t, mode):
+            def f():
+                a.mode.set(mode); a._hint(); a.color.set(color); a._on_color(load=False)
+                a.tidx.set(t); a.scale.set(t); a._tlabel(); a._load_from_browser()
+            return f
+        def step(d):
+            return lambda: a._step_t(d)
+        def mode(m):
+            return lambda: (a.mode.set(m), a._on_mode())
+        def cal(v):
+            return lambda: (a.deepcal.set(v), a._refresh_table())
+        out = [('① 資料集影像（紅色車，真實 1.7 m）→ ② 自動遮罩 YOLO11 → SAM → ③ 6 種方法同時估測', ds('red', 2, 'auto'), 4.5),
+               ('換距離：3.7 m（鍵盤 → 或拖曳距離滑桿）', step(4), 3.5),
+               ('換距離：6.2 m（遠距離）', step(5), 3.5),
+               ('遮罩改用資料集手繪遮罩（論文實驗用）', mode('dataset'), 3.0),
+               ('深度模型改看原始輸出（未校正）', cal(False), 3.0),
+               ('深度模型套用線性校正（公平比較）', cal(True), 2.0)]
+        if A.demo_video:
+            def vid():
+                a.mode.set('auto'); a._hint(); a.skip.set(15); a.load_video(A.demo_video)
+            out.append(('影片模式：CARLA 連續接近 6.7 → 1.2 m，每 15 格自動遮罩＋估測', vid, 1.0))
+            out.append(('PLAY', lambda: a.toggle_play(), 2.0))
+        return out
+
+    def start(s):
+        s.write(s.compose(None, ('CA-DFDS 新版 GUI v3 操作示範', '單眼失焦車距估測 · 6 種方法同步比較 · CARLA 模擬資料')), int(2.5 * s.FPS))
+        s.queue = s.steps(); s.next_step()
+
+    def next_step(s):
+        if not s.queue:
+            return s.finish()
+        cap, act, hold = s.queue.pop(0)
+        if cap != 'PLAY':
+            s.caption = cap
+        act()
+        s.wait(hold, play=cap == 'PLAY')
+
+    def wait(s, hold, play=False, t0=None, n=0):
+        if not s.app.worker.ready and not A.no_deep:        # model warm-up is not recorded (it happens once at start-up)
+            s.root.after(200, lambda: s.wait(hold, play, t0, n)); return
+        s.grab()
+        done = (not s.app.playing and not s.busy()) if play else not s.busy()
+        if (done and n > 3) or n > 120 * s.FPS:
+            if t0 is None:
+                t0 = s.frames
+            if s.frames - t0 >= hold * s.FPS:
+                return s.next_step()
+        s.root.after(int(1000 / s.FPS) - 20, lambda: s.wait(hold, play, t0, n + 1))
+
+    def finish(s):
+        s.enc.stdin.close(); s.enc.wait()
+        with open(os.path.splitext(A.demo_record)[0] + '_log.json', 'w', encoding='utf-8') as fh:
+            json.dump(dict(fps_capture=s.FPS, frames=s.frames, duration_s=round(s.frames / s.FPS, 2), theme=A.theme,
+                           note='capture = this window only (PrintWindow); CA-DFDS ms = CPU time shown in the GUI', log=s.log),
+                      fh, indent=1, ensure_ascii=False)
+        s.app._quit()
+
+
 def main():
     try:
         import ctypes; ctypes.windll.shcore.SetProcessDpiAwareness(1)
@@ -1002,6 +1136,8 @@ def main():
                 root.after(500, lambda: snap(n + 1)); return
             root.update(); grab_window(root).save(A.screenshot); app._quit()
         root.after(1500, snap)
+    if A.demo_record:
+        DemoRecorder(root, app).start()
     root.mainloop()
 
 

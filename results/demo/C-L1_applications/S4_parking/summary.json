@@ -1,0 +1,68 @@
+{
+  "scenario": "S4_parking",
+  "title": "parking",
+  "frames": 240,
+  "frames_evaluated": 240,
+  "fps": 30,
+  "duration_s": 8.0,
+  "gt_range_m": [
+    1.499,
+    6.698
+  ],
+  "colors": [
+    "blue"
+  ],
+  "cam_z_m": 0.8,
+  "side_cars": [
+    {
+      "blueprint": "vehicle.lincoln.mkz",
+      "lateral_m": -3.0,
+      "ahead_m": 8.0
+    },
+    {
+      "blueprint": "vehicle.dodge.charger",
+      "lateral_m": 3.0,
+      "ahead_m": 6.0
+    }
+  ],
+  "rmse_m": {
+    "cadfds": 0.2925,
+    "stmap": 0.2997,
+    "unidepth": 0.5623,
+    "depthpro": 0.5232
+  },
+  "mae_m": {
+    "cadfds": 0.2483,
+    "stmap": 0.2632,
+    "unidepth": 0.4454,
+    "depthpro": 0.4786
+  },
+  "rmse_by_color_m": {
+    "blue": {
+      "cadfds": 0.2925,
+      "stmap": 0.2997,
+      "unidepth": 0.5623,
+      "depthpro": 0.5232
+    }
+  },
+  "rmse_le_3_7m": {
+    "cadfds": 0.234,
+    "stmap": 0.1904,
+    "unidepth": 0.7701,
+    "depthpro": 0.3407
+  },
+  "rmse_gt_3_7m": {
+    "cadfds": 0.3329,
+    "stmap": 0.3656,
+    "unidepth": 0.2996,
+    "depthpro": 0.6346
+  },
+  "cadfds_ms_median": 31.5,
+  "deep_ms_median": {
+    "unidepth": 28.2,
+    "depthpro": 259.3
+  },
+  "calibration": "results/calibration_methods.json (opt, stmap, unidepth_lin, depthpro_lin; white+gray+black calibration set, not refitted)",
+  "source": "<DATA>/continuous/S4_parking (scripts/gen_continuous.py), meta.json copied here",
+  "hardware": "NVIDIA GeForce RTX 5080"
+}

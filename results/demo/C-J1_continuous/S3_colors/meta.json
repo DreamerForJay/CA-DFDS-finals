@@ -1,0 +1,64 @@
+{
+  "scenario": "S3",
+  "title": "colors",
+  "map": "Carla/Maps/Town10HD_Opt",
+  "fps": 30,
+  "fov_deg": 48.45549063590834,
+  "focus_cm": 1500.0,
+  "apertures": [
+    1.4,
+    22.0
+  ],
+  "cam_x": 4.0,
+  "cam_z": 0.8,
+  "target": "vehicle.firetruck.actors",
+  "colors": {
+    "red": "255,0,0",
+    "green": "0,255,0",
+    "blue": "0,0,255",
+    "yellow": "255,255,0"
+  },
+  "motion_blur_intensity": 0.0,
+  "side_cars": [],
+  "created": "2026-12-12 03:26",
+  "note": "kinematic target (set_transform each tick); GT = camera to rear bumper along the lane direction",
+  "half_length_m": 4.29,
+  "frames": 360,
+  "geometry": {
+    "cam_loc": [
+      -60.6543,
+      24.4795,
+      0.0327
+    ],
+    "fwd": [
+      0.9999,
+      0.0027,
+      -0.0132
+    ],
+    "right": [
+      -0.0027,
+      1.0,
+      -0.005
+    ],
+    "ground_z": 0.0326,
+    "top_loc": [
+      -59.1544,
+      24.4835,
+      24.0853
+    ],
+    "top_fov": 60.0,
+    "side_loc": [
+      -59.6979,
+      40.4819,
+      3.0853
+    ],
+    "side_fov": 55.0,
+    "side_pitch": -7.0,
+    "side_yaw": -89.848,
+    "observer_size": [
+      1920,
+      1080
+    ]
+  },
+  "geometry_note": "copied from S1_approach (same spawn point and observer cameras; recorded by gen_continuous.py)"
+}
