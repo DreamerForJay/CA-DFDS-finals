@@ -1,5 +1,9 @@
 # 桌機 AI 紀錄（每次排程執行在最上方新增一筆）
 
+## 2026-12-12 v8（使用者要求整份重審）
+- 重畫 DFDS 架構圖並逐步講解；CA-DFDS 用論文圖 1，架構頁紅框逐一框出、模組頁先放大模組再講解（同 GEMO3D 決賽動畫）；移除平滑轉場與頁首小字；v7 Teaser 不採用。
+- 簡報 v8（20 頁，講稿 9:35）。排程之後只整合實驗結果，不改結構（見 _build/DECK_BACKLOG.md）。
+
 ## 2026-12-12 排程 v7
 - issue：無 lab-done 結果（#1–#12 皆未標 lab-done），未讀新結果、未留言。
 - 簡報優化：完成 DECK_BACKLOG B1，第 2 頁新增 Teaser（紅色車 6.7→1.2 m 四張關鍵幀＋估測／真值／誤差；數字出自 results/demo/C-A1_teaser/per_frame.csv、summary.json，12 距離 RMSE 0.295 m、480 張 RMSE 0.337 m）。後續頁碼 +1。
