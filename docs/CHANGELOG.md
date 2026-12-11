@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #13 有無分割遮罩對照
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/ablation_mask.py`，以及 `results/ablation_mask*.csv/json`、`fig_13_mask_region.png`、`fig_13_mask_rmse.png`。RESULTS 補充 X。
+- 限定車輛區域讓近距離（≤ 3.7 m）RMSE 由 0.443 降到 0.22 m。外框與精細遮罩在這組 CARLA 資料幾乎相同（0.329／0.337 m）。
+
 ## 2026-12-12｜issue #3 曝光正規化
 
 執行者：Claude（實驗室主機，/loop）

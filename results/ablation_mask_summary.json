@@ -1,0 +1,82 @@
+{
+ "results": [
+  {
+   "method": "CA-DFDS",
+   "region": "A",
+   "region_zh": "整張影像（不分割）",
+   "rmse_m": 0.3744,
+   "rmse_near_le3_7_m": 0.4425,
+   "rmse_far_gt3_7_m": 0.2908,
+   "bias_m": -0.0178,
+   "calib_r2": 0.9418,
+   "coef_m": "-0.00243568 0.470581 1.45049"
+  },
+  {
+   "method": "CA-DFDS",
+   "region": "B",
+   "region_zh": "車輛外框",
+   "rmse_m": 0.3287,
+   "rmse_near_le3_7_m": 0.2218,
+   "rmse_far_gt3_7_m": 0.4085,
+   "bias_m": 0.0496,
+   "calib_r2": 0.946,
+   "coef_m": "-0.0644496 1.25164 0.709728"
+  },
+  {
+   "method": "CA-DFDS",
+   "region": "C",
+   "region_zh": "分割遮罩（論文）",
+   "rmse_m": 0.3372,
+   "rmse_near_le3_7_m": 0.2246,
+   "rmse_far_gt3_7_m": 0.4206,
+   "bias_m": 0.0555,
+   "calib_r2": 0.942,
+   "coef_m": "-0.0653029 1.25945 0.698047"
+  },
+  {
+   "method": "grayscale",
+   "region": "A",
+   "region_zh": "整張影像（不分割）",
+   "rmse_m": 0.3656,
+   "rmse_near_le3_7_m": 0.4328,
+   "rmse_far_gt3_7_m": 0.2827,
+   "bias_m": -0.0103,
+   "calib_r2": 0.9455,
+   "coef_m": "-0.000100394 0.14537 1.41699"
+  },
+  {
+   "method": "grayscale",
+   "region": "B",
+   "region_zh": "車輛外框",
+   "rmse_m": 0.3516,
+   "rmse_near_le3_7_m": 0.1955,
+   "rmse_far_gt3_7_m": 0.4572,
+   "bias_m": 0.095,
+   "calib_r2": 0.9384,
+   "coef_m": "-0.00741451 0.429887 0.495101"
+  },
+  {
+   "method": "grayscale",
+   "region": "C",
+   "region_zh": "分割遮罩（論文）",
+   "rmse_m": 0.3617,
+   "rmse_near_le3_7_m": 0.2023,
+   "rmse_far_gt3_7_m": 0.4698,
+   "bias_m": 0.1016,
+   "calib_r2": 0.9337,
+   "coef_m": "-0.00754064 0.433453 0.47957"
+  }
+ ],
+ "example": {
+  "image": "D:\\Carla-0.10.0-Win64-Shipping\\Carla-0.10.0-Win64-Shipping\\datas\\firetruck_red\\Test_dataset_Focus1500cm_f1.4_f22.0\\T06\\R\\D3.7_shot01.png",
+  "gt_m": 3.7,
+  "pred": {
+   "cadfds_A": 3.7672,
+   "cadfds_B": 3.7203,
+   "cadfds_C": 3.7355,
+   "gray_A": 3.7269,
+   "gray_B": 3.7727,
+   "gray_C": 3.7913
+  }
+ }
+}
