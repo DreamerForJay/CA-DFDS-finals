@@ -3,6 +3,8 @@
 本檔是所有 AI（Claude、Codex、Copilot…）與同學接手本 repo 時**第一個要讀的檔案**。
 專案背景與任務清單見 [README.md](README.md)；最新進度見 [docs/CHANGELOG.md](docs/CHANGELOG.md)。
 
+> **2026-12-12 起**：實驗室 AI 請先讀 [automation/LAB_AGENT.md](automation/LAB_AGENT.md)，依 `lab-task` issue 自動執行。
+
 ## 1. 目前狀態（2026-11-18）
 
 - README 任務 A–G **全部完成**，數值結果見 [RESULTS.md](RESULTS.md)，完整流程與發現見 [docs/LAB_REPORT_2026-11-15.md](docs/LAB_REPORT_2026-11-15.md)。
@@ -44,7 +46,7 @@
    - 然後 `git commit` + `git push`；若結果檔有變，再執行 `bash scripts/sync_drive.sh` 同步 Google Drive。
 2. **Git 身分**：在本 repo 一律以 `DreamerForJay <DreamerForJay@users.noreply.github.com>` 提交。實驗室主機已在 repo 內設定（`git config --local`）；**不要使用或修改電腦的全域 Git 身分**——那是別人的帳號，曾造成 commit 掛到他人名下（已於 2026-11-15 修正）。提交前可用 `git config user.email` 確認。
 3. **不要改寫已推送的歷史**（`push --force`、rebase 已推送的 commit），除非 repo 擁有者明確要求。
-4. **不開 GitHub issue**：實驗待辦寫在 [docs/NEXT_EXPERIMENTS.md](docs/NEXT_EXPERIMENTS.md)，結果寫在 `RESULTS.md`。原 issue #1–#8 的內容與留言已封存於 [docs/ISSUES_ARCHIVE.md](docs/ISSUES_ARCHIVE.md)。
+4. **任務改用 GitHub issue 自動化流程（2026-12-12 起）**：待辦是標 `lab-task` 的 issue，依 [automation/LAB_AGENT.md](automation/LAB_AGENT.md) 與 [automation/PROTOCOL.md](automation/PROTOCOL.md) 執行與回報；總表見置頂 issue #11。舊 issue 封存於 [docs/ISSUES_ARCHIVE.md](docs/ISSUES_ARCHIVE.md)（編號與新 issue 無關）。
 5. **commit 訊息**沿用 `lab results: <任務代號與一句摘要>` 或 `docs: …`／`scripts: …`。
 6. **不要提交**：影像資料、`.venv-cadfds/`、`logs/bin/`（ffmpeg 執行檔）、`logs/scratch/`、任何憑證檔（如 `rclone.conf`）。單檔 > 95 MB 改放 Drive 並在 CHANGELOG 寫連結。
 7. 結果檔放在 `results/`（需 `git add -f`）；特徵檔 `features/*.npz` 被 `.gitignore` 排除，也需 `git add -f`。
