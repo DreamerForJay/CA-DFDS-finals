@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #1 校正成本曲線
+
+執行者：Claude（實驗室主機，/loop 自動處理 lab-task）
+
+- 新增 `scripts/calib_budget.py`（只用現有特徵），以及 `results/calib_budget.{csv,png}`、`calib_budget_summary.json`。RESULTS 補充 U。
+- 結論：3 色 × 13 距離 × 1 張 = 39 張即可維持 0.337 m（與全部 390 張相同）。車色數與距離數影響大，每距離張數影響小（模擬上限）。
+
 ## 2026-12-12｜補齊 Demo 素材：CARLA 連續序列、GUI 錄影、網頁補充（遮罩盤點、通道權重互動、短片）
 
 執行者：Claude（實驗室主機）

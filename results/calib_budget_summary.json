@@ -1,0 +1,38 @@
+{
+ "full_set": {
+  "weights": "paper",
+  "colors": "white+gray+black",
+  "n_colors": 3,
+  "n_distances": 13,
+  "shots_per_distance": 10,
+  "total_images": 390,
+  "repeats": 1,
+  "rmse_mean_m": 0.3372,
+  "rmse_std_m": 0.0,
+  "rmse_max_m": 0.3372
+ },
+ "smallest_within_5pct": {
+  "weights": "paper",
+  "colors": "white+gray+black",
+  "n_colors": 3,
+  "n_distances": 13,
+  "shots_per_distance": 1,
+  "total_images": 39,
+  "repeats": 20,
+  "rmse_mean_m": 0.3369,
+  "rmse_std_m": 0.0011,
+  "rmse_max_m": 0.3392
+ },
+ "smallest_within_10pct": {
+  "weights": "paper",
+  "colors": "white+gray+black",
+  "n_colors": 3,
+  "n_distances": 7,
+  "shots_per_distance": 1,
+  "total_images": 21,
+  "repeats": 20,
+  "rmse_mean_m": 0.3649,
+  "rmse_std_m": 0.0018,
+  "rmse_max_m": 0.3678
+ }
+}
