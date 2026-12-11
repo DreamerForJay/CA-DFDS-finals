@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #3 曝光正規化
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/exposure_norm.py`，以及 `results/exposure_norm.{csv,png}`、`exposure_norm_summary.json`。RESULTS 補充 W。
+- 共比較 10 種方法（N0–N5 與組合）。建議「已知曝光值反算＋排除飽和像素」（N5＋N3）：原始曝光 0.369 m（原 0.384），×0.5–×2.0 為 0.37–0.50 m（原 0.49–0.92）。用影像統計量正規化（σ ÷ 亮度、中位亮度、背景增益）會破壞跨車色校正，不建議。
+
 ## 2026-12-12｜issue #2 近遠互補（混合系統）
 
 執行者：Claude（實驗室主機，/loop）
