@@ -640,3 +640,29 @@
   - `results/calib_budget.csv`：全部 5 × 4 × 3 × 2 組合的平均、標準差、最差值
   - `results/calib_budget.png`：300 dpi
   - `results/calib_budget_summary.json`
+
+## 補充 V｜近遠互補：CA-DFDS（近）＋UniDepthV2（遠）（issue #2）（2026-12-12）
+
+- 指令：`python scripts/hybrid_eval.py`。不重跑模型，使用既有逐張結果：
+  - CA-DFDS：`features/*.npz`，論文權重＋`opt` 曲線，手繪遮罩
+  - UniDepthV2：`results/deep_calib.csv`、`results/deep_baselines.csv`，線性校正 `unidepth_lin`
+  - 旋轉：`results/demo/rotation_deep.csv`。CA-DFDS 對旋轉不變（補充 S），所以沿用原值。
+- **門檻與權重只用校正集決定**（白＋灰＋黑 1.0–7.0 m，390 張，最小化 RMSE）。測試集 480 張只用來報告。
+
+| 方法 | 整體 RMSE | ≤ 3.7 m | > 3.7 m | 旋轉 180° | 校正集 RMSE |
+|---|---|---|---|---|---|
+| CA-DFDS | 0.337 | 0.225 | 0.421 | 0.337 | 0.4508 |
+| UniDepthV2（線性校正） | 0.357 | 0.467 | 0.191 | 3.013 | 0.6052 |
+| A 硬切換（CA-DFDS 估測 < 4.95 m） | 0.217 | 0.225 | 0.210 | 2.372 | 0.2659 |
+| B 線性加權（2.0–6.1 m） | 0.181 | 0.195 | 0.166 | 2.357 | 0.2487 |
+| C σ 切換（σ < 4.3414，約 4.935 m） | 0.217 | 0.225 | 0.210 | 2.379 | 0.2643 |
+| 參考：用真實距離 3.7 m 切換（不可部署） | 0.208 | 0.225 | 0.191 | 2.636 | — |
+
+- **結論：線性加權（B）把 480 張 RMSE 由 0.337（CA-DFDS）／0.357（UniDepthV2）降到 0.181 m**，近距離與遠距離都比單一方法好（0.195／0.166 m）。硬切換 A、C 為 0.217 m。
+- **代價：混合後失去旋轉不變性。** 影像旋轉 180° 時，UniDepthV2 的部分會失準，混合結果為 2.36–2.38 m；單用 CA-DFDS 仍是 0.337 m。用在相機姿態穩定的場景（如固定倒車鏡頭）才適合。
+- 計時（RTX 5080，兩模型每張都跑、依序執行）：CA-DFDS GPU fp32 全流程 72.92 ms，加 UniDepthV2 推論 26.8 ms，合計約 99.7 ms（約 10 FPS）。A／C 在近距離可以不跑 UniDepthV2，這種情況沒有另外計時。
+- 限制：全部為 CARLA 模擬，車種只有消防車；混合參數依賴校正集的距離分布。
+- 檔案：
+  - `results/hybrid.csv`：逐張結果
+  - `results/hybrid_summary.json`：參數、各分段與各色 RMSE
+  - `results/hybrid.png`：300 dpi 長條圖

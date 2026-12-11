@@ -1,0 +1,104 @@
+{
+ "params": {
+  "A_threshold_m": 4.95,
+  "B_d0_m": 2.0,
+  "B_d1_m": 6.1,
+  "C_sigma_threshold": 4.3414,
+  "C_equivalent_distance_m": 4.935
+ },
+ "results": {
+  "cadfds": {
+   "rmse_m": 0.3372,
+   "rmse_near_le3_7_m": 0.2246,
+   "rmse_far_gt3_7_m": 0.4206,
+   "rmse_rot180_m": 0.3372,
+   "bias_m": 0.0555,
+   "calib_set_rmse_m": 0.4508,
+   "by_color": {
+    "red": 0.2759,
+    "green": 0.1956,
+    "blue": 0.3479,
+    "black": 0.4684
+   }
+  },
+  "unidepth_lin": {
+   "rmse_m": 0.357,
+   "rmse_near_le3_7_m": 0.4674,
+   "rmse_far_gt3_7_m": 0.1911,
+   "rmse_rot180_m": 3.0125,
+   "bias_m": -0.1205,
+   "calib_set_rmse_m": 0.6052,
+   "by_color": {
+    "red": 0.3034,
+    "green": 0.3916,
+    "blue": 0.3165,
+    "black": 0.4054
+   }
+  },
+  "A_switch": {
+   "rmse_m": 0.2174,
+   "rmse_near_le3_7_m": 0.2246,
+   "rmse_far_gt3_7_m": 0.21,
+   "rmse_rot180_m": 2.3717,
+   "bias_m": -0.0029,
+   "calib_set_rmse_m": 0.2659,
+   "by_color": {
+    "red": 0.1638,
+    "green": 0.1851,
+    "blue": 0.2735,
+    "black": 0.2307
+   }
+  },
+  "B_blend": {
+   "rmse_m": 0.1807,
+   "rmse_near_le3_7_m": 0.1945,
+   "rmse_far_gt3_7_m": 0.1657,
+   "rmse_rot180_m": 2.3566,
+   "bias_m": -0.0593,
+   "calib_set_rmse_m": 0.2487,
+   "by_color": {
+    "red": 0.1827,
+    "green": 0.1569,
+    "blue": 0.1822,
+    "black": 0.1984
+   }
+  },
+  "C_sigma": {
+   "rmse_m": 0.2174,
+   "rmse_near_le3_7_m": 0.2246,
+   "rmse_far_gt3_7_m": 0.2099,
+   "rmse_rot180_m": 2.3788,
+   "bias_m": -0.0029,
+   "calib_set_rmse_m": 0.2643,
+   "by_color": {
+    "red": 0.1636,
+    "green": 0.1851,
+    "blue": 0.2735,
+    "black": 0.2307
+   }
+  },
+  "oracle_gt3.7": {
+   "rmse_m": 0.2085,
+   "rmse_near_le3_7_m": 0.2246,
+   "rmse_far_gt3_7_m": 0.1911,
+   "rmse_rot180_m": 2.6358,
+   "bias_m": -0.0428,
+   "calib_set_rmse_m": null,
+   "by_color": {
+    "red": 0.1894,
+    "green": 0.1704,
+    "blue": 0.2363,
+    "black": 0.2307
+   }
+  }
+ },
+ "timing": {
+  "cadfds_gpu_fp32_full_ms": 72.92,
+  "unidepth_inference_ms": 26.8,
+  "hybrid_sequential_ms": 99.7,
+  "note": "CA-DFDS = full pipeline incl. image read (results/timing_full_pipeline.json, gpu_fp32_full); UniDepthV2 = model inference only (deep_baselines.csv unidepth_ms median, image already in memory). Hybrid = both run on every frame, sequentially; strategy A/C could skip UniDepthV2 for near frames, which is not timed here."
+ },
+ "n_test": 480,
+ "n_calib": 390,
+ "note": "Parameters chosen on the calibration set only; oracle uses the true distance and is not deployable."
+}

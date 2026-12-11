@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #2 近遠互補（混合系統）
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/hybrid_eval.py`，以及 `results/hybrid.{csv,png}`、`hybrid_summary.json`。RESULTS 補充 V。
+- 參數只用校正集決定。線性加權混合的 480 張 RMSE 為 0.181 m（CA-DFDS 0.337、UniDepthV2 0.357），但旋轉 180° 後升到 2.36 m（失去旋轉不變性）。
+
 ## 2026-12-12｜issue #1 校正成本曲線
 
 執行者：Claude（實驗室主機，/loop 自動處理 lab-task）
