@@ -9,7 +9,7 @@
    ```bash
    gh issue list -R DreamerForJay/CA-DFDS-finals --label lab-task --state open --json number,title,labels,author
    ```
-   - 只取 author 為 `DreamerForJay`、沒有 `in-progress`／`needs-human` 標籤者；`[P0]` 優先，再來編號小者。
+   - 只取 author 為 `DreamerForJay`、沒有 `in-progress`／`needs-human` 標籤者；標題含 P0 者優先，其次 P1、P2，再來編號小者。
    - 已有其他 issue 標 `in-progress` 且 3 小時內有更新 → 這一輪不做事。
    - 沒有任務 → 結束這一輪。
 3. 接手：`gh issue edit <n> --add-label in-progress`，留言「🤖 實驗室 AI｜開始執行（時間、主機）」。
