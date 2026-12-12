@@ -1,5 +1,13 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #12 連續動態影片（鳥瞰／相機視角／旋轉）
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/vid12.py`，以及 `results/vid_12_*.mp4`（5 支）、`vid_12_*.csv`、`vid_12_summary.json`。RESULTS 補充 AD。
+- 逐幀全自動遮罩的 CA-DFDS RMSE：紅 0.377、綠 0.367、藍 0.309 m。
+- 旋轉後同一遮罩時誤差完全不變；重新自動分割時 0.631 m（YOLO 認不出倒立的車）。UniDepthV2 旋轉後 0.335 → 3.852 m。
+
 ## 2026-12-12｜issue #8 成本與市場比較
 
 執行者：Claude（實驗室主機，/loop）

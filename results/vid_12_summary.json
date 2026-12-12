@@ -1,0 +1,55 @@
+{
+ "segments": {
+  "approach_red": {
+   "frames": 300,
+   "cadfds_rmse_m": 0.3771,
+   "cadfds_n": 300,
+   "unidepth_rmse_m": 0.335,
+   "unidepth_n": 300,
+   "rot_cadfds_rmse_m": 0.6306,
+   "rot_cadfds_n": 300,
+   "rot_unidepth_rmse_m": 3.8519,
+   "rot_unidepth_n": 300,
+   "rot_samemask_cadfds_rmse_m": 0.3771,
+   "rot_samemask_cadfds_n": 300,
+   "auto_mask_iou_median": 0.9824,
+   "auto_mask_iou_min": 0.8575,
+   "mask_source_counts": {
+    "track": 81,
+    "yolo": 219
+   },
+   "rot_mask_source_counts": {
+    "fallback": 1,
+    "track": 289,
+    "yolo": 10
+   }
+  },
+  "approach_green": {
+   "frames": 90,
+   "cadfds_rmse_m": 0.3672,
+   "cadfds_n": 90,
+   "unidepth_rmse_m": 0.3041,
+   "unidepth_n": 90,
+   "auto_mask_iou_median": 0.9801,
+   "auto_mask_iou_min": 0.8838,
+   "mask_source_counts": {
+    "track": 33,
+    "yolo": 57
+   }
+  },
+  "approach_blue": {
+   "frames": 90,
+   "cadfds_rmse_m": 0.309,
+   "cadfds_n": 90,
+   "unidepth_rmse_m": 0.4141,
+   "unidepth_n": 90,
+   "auto_mask_iou_median": 0.9821,
+   "auto_mask_iou_min": 0.8798,
+   "mask_source_counts": {
+    "track": 26,
+    "yolo": 64
+   }
+  }
+ },
+ "note": "fully automatic masks (YOLO11 → SAM with tracking); curves opt / unidepth_lin from the white+gray+black calibration set (not refitted). Continuous CARLA sequences, see RESULTS supplement T."
+}
