@@ -1,5 +1,16 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #17 混合系統條件執行計時
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/hybrid_timing.py`，以及 `results/hybrid_timing.csv`、`hybrid_timing_summary.json`、`fig_17_hybrid_timing.png`。RESULTS 補充 AG。
+- 實測結果（含讀圖、不含遮罩，RTX 5080）：
+  - CA-DFDS 單獨：75.1 ms
+  - A 條件執行：84.8 ms（UniDepthV2 呼叫比例 39%，RMSE 0.217 m）
+  - B 條件執行：96.5 ms（79%，RMSE 0.181 m）
+  - 每張都跑兩模型：102.4 ms
+
 ## 2026-12-12｜issue #9 gamma 1.0 實際重新渲染
 
 執行者：Claude（實驗室主機，/loop）

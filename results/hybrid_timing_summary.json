@@ -1,0 +1,113 @@
+{
+ "cadfds": {
+  "all": {
+   "n": 480,
+   "mean_ms": 75.07,
+   "median_ms": 74.78,
+   "fps_mean": 13.3,
+   "unidepth_call_rate": 0.0,
+   "rmse_m": 0.3372
+  },
+  "near_le3_7": {
+   "n": 240,
+   "mean_ms": 76.1,
+   "median_ms": 75.51,
+   "fps_mean": 13.1,
+   "unidepth_call_rate": 0.0,
+   "rmse_m": 0.2247
+  },
+  "far_gt3_7": {
+   "n": 240,
+   "mean_ms": 74.03,
+   "median_ms": 73.4,
+   "fps_mean": 13.5,
+   "unidepth_call_rate": 0.0,
+   "rmse_m": 0.4206
+  }
+ },
+ "always": {
+  "all": {
+   "n": 480,
+   "mean_ms": 102.4,
+   "median_ms": 102.22,
+   "fps_mean": 9.8,
+   "unidepth_call_rate": 1.0,
+   "rmse_m": 0.1807
+  },
+  "near_le3_7": {
+   "n": 240,
+   "mean_ms": 104.85,
+   "median_ms": 104.83,
+   "fps_mean": 9.5,
+   "unidepth_call_rate": 1.0,
+   "rmse_m": 0.1945
+  },
+  "far_gt3_7": {
+   "n": 240,
+   "mean_ms": 99.96,
+   "median_ms": 99.72,
+   "fps_mean": 10.0,
+   "unidepth_call_rate": 1.0,
+   "rmse_m": 0.1657
+  }
+ },
+ "A_cond": {
+  "all": {
+   "n": 480,
+   "mean_ms": 84.81,
+   "median_ms": 78.22,
+   "fps_mean": 11.8,
+   "unidepth_call_rate": 0.385,
+   "rmse_m": 0.2174
+  },
+  "near_le3_7": {
+   "n": 240,
+   "mean_ms": 75.7,
+   "median_ms": 75.66,
+   "fps_mean": 13.2,
+   "unidepth_call_rate": 0.0,
+   "rmse_m": 0.2247
+  },
+  "far_gt3_7": {
+   "n": 240,
+   "mean_ms": 93.91,
+   "median_ms": 98.16,
+   "fps_mean": 10.6,
+   "unidepth_call_rate": 0.771,
+   "rmse_m": 0.21
+  }
+ },
+ "B_cond": {
+  "all": {
+   "n": 480,
+   "mean_ms": 96.51,
+   "median_ms": 100.58,
+   "fps_mean": 10.4,
+   "unidepth_call_rate": 0.79,
+   "rmse_m": 0.1807
+  },
+  "near_le3_7": {
+   "n": 240,
+   "mean_ms": 92.68,
+   "median_ms": 101.47,
+   "fps_mean": 10.8,
+   "unidepth_call_rate": 0.579,
+   "rmse_m": 0.1945
+  },
+  "far_gt3_7": {
+   "n": 240,
+   "mean_ms": 100.34,
+   "median_ms": 100.38,
+   "fps_mean": 10.0,
+   "unidepth_call_rate": 1.0,
+   "rmse_m": 0.1657
+  }
+ },
+ "params": {
+  "A_threshold_m": 4.95,
+  "B_d0_m": 2.0,
+  "B_d1_m": 6.1,
+  "hardware": "NVIDIA GeForce RTX 5080",
+  "note": "includes PNG read, excludes mask; GPU fp32; 10 warm-up images; always = B blend computed with both models every image"
+ }
+}
