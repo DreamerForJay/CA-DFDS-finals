@@ -1,5 +1,11 @@
 # 桌機 AI 紀錄（每次排程執行在最上方新增一筆）
 
+## 2026-12-12 15:12 排程（無變更，#18 仍暫緩整合）
+- issue：lab-done 中只有 #18（GPU 計時口徑統一）未 deck-synced，內容先前已讀，待整合項目不變（第 19 頁講稿、script_qa.md Q13：71 ms／14.1 FPS → 約 75 ms／張、約 13 FPS，RTX 5080，含讀圖、不含遮罩產生）。
+- 未產生新版本：使用者 15:11 仍在 PowerPoint 直接編輯並存檔 v17 pptx；v18 試做（make_v18_zoom.py、make_arch_v18.py）未定版。此時建置會與手動修改分岔，#18 不標 deck-synced。
+- DECK_BACKLOG：剩 B3（v8 不採用）、B5（需使用者同意），不動。
+- 開新 issue：無（#6、#10 needs-human 仍待使用者）。
+
 ## 2026-12-12 14:42 排程（無變更，#18 仍暫緩整合）
 - issue：lab-done 中只有 #18（GPU 計時口徑統一）未 deck-synced；內容已於 14:12 讀過，待整合項目不變（第 19 頁講稿、script_qa.md Q13 的 71 ms／14.1 FPS → 約 75 ms／張、約 13 FPS，RTX 5080，含讀圖、不含遮罩產生）。
 - 未產生新版本：使用者正在 PowerPoint 直接編輯 v17 pptx（14:41 存檔），v18 試做（make_v18_zoom.py、make_arch_v18.py）尚未定版；此時建置會與手動修改分岔。#18 暫不標 deck-synced。
