@@ -1,5 +1,11 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #8 成本與市場比較
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `docs/MARKET_COMPARISON.md`：相機、雙目、2D／3D 光達、超音波、AGV 安全掃描器的價格與規格。共 10 個來源，查詢日期 2026-12-12；查不到的填「—」。RESULTS 補充 AC。
+
 ## 2026-12-12｜issue #5 低階硬體計時與加速
 
 執行者：Claude（實驗室主機，/loop）

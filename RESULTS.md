@@ -875,3 +875,12 @@
   - 不含遮罩產生（YOLO＋SAM，GPU 約 120 ms；見補充 M）。
   - 4 執行緒只是低功耗的代理，不等於筆電或 Jetson 的實測。
 - 檔案：`results/timing_platforms.json`（各平台 × 版本 × 各段中位數、RMSE、LUT 記憶體）。
+
+## 補充 AC｜成本與市場比較（issue #8）（2026-12-12）
+
+- 文件：[`docs/MARKET_COMPARISON.md`](docs/MARKET_COMPARISON.md)。所有數字都附官方或經銷商網址（查詢日期 2026-12-12），查不到的填「—」。
+- 重點：
+  - 相機成本：一般相機模組 25 美元起，車規 GMSL2 相機 429 美元。
+  - 其他感測器：雙目 ZED 2i 499 美元；2D 光達 RPLIDAR A1 99 美元（0.15–12 m）；3D 光達 Livox Mid-360 為 40–70 m、≤2 cm，但官方價格無法取得。
+  - 倒車超音波 Bosch 第 6 代為 0.15–5.5 m。AGV 安全掃描器 SICK nanoScan3 保護區 3 m，具 SIL 2 認證。
+- 定位：CA-DFDS 的 1.2–6.7 m 與倒車超音波範圍重疊，只需一顆相機，可做低速近距離測距或輔助警示；不能取代有安全認證的 AGV 防撞，也不能取代公分級光達。
