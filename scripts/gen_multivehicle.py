@@ -63,7 +63,10 @@ def main():
     ap.add_argument('--set', choices=['test', 'calib'], required=True)
     ap.add_argument('--shots', type=int, default=10)
     ap.add_argument('--distances', type=float, nargs='*')
+    ap.add_argument('--focus', type=float, default=1500.0, help='focal distance in cm (default 1500 = paper setting; issue #16 also uses 700)')
     a = ap.parse_args()
+    global FOCUS_CM
+    FOCUS_CM = a.focus
     cname, crgb = a.color.split('=')
     dists = a.distances or ([round(1.2 + 0.5 * i, 1) for i in range(13)] if a.set == 'test' else [round(1.0 + 0.5 * i, 1) for i in range(13)])
     kind = 'Test' if a.set == 'test' else 'Training'

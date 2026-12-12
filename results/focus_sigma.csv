@@ -1,0 +1,709 @@
+﻿data,focus_m,source,t,dist_m,sigma,path
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.57074,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot01.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.57217,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot02.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.57379,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot03.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.5755,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot04.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.57214,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot05.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.57347,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot06.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.57634,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot07.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.58033,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot08.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.58274,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot09.png
+A,7,既有資料（論文表 6，訓練集）,1,1.0,0.58323,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T01\R\D1.0_shot10.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.56941,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot01.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.57219,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot02.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.57574,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot03.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.57802,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot04.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.58081,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot05.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.58359,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot06.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.58609,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot07.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.58917,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot08.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.59502,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot09.png
+A,7,既有資料（論文表 6，訓練集）,2,1.5,0.59788,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T02\R\D1.5_shot10.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.93667,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot01.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.93788,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot02.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.94666,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot03.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.95443,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot04.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.95745,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot05.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.96411,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot06.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.97067,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot07.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.97871,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot08.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.98395,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot09.png
+A,7,既有資料（論文表 6，訓練集）,3,2.0,0.98214,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T03\R\D2.0_shot10.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.38316,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot01.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.39378,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot02.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.39268,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot03.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.38984,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot04.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.39789,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot05.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.4047,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot06.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.413,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot07.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.42271,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot08.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.41816,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot09.png
+A,7,既有資料（論文表 6，訓練集）,4,2.5,1.42607,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T04\R\D2.5_shot10.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.29311,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot01.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.28656,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot02.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.29306,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot03.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.3028,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot04.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.31172,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot05.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.32366,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot06.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.31617,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot07.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.31449,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot08.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.32565,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot09.png
+A,7,既有資料（論文表 6，訓練集）,5,3.0,2.33014,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T05\R\D3.0_shot10.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.40964,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot01.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.41639,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot02.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.42364,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot03.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.43487,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot04.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.45595,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot05.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.4474,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot06.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.45803,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot07.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.4739,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot08.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.48575,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot09.png
+A,7,既有資料（論文表 6，訓練集）,6,3.5,3.49966,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T06\R\D3.5_shot10.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.41876,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot01.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.41547,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot02.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.41866,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot03.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.40331,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot04.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.38946,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot05.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.40207,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot06.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.416,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot07.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.42587,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot08.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.45392,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot09.png
+A,7,既有資料（論文表 6，訓練集）,7,4.0,4.44632,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T07\R\D4.0_shot10.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,5.88503,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot01.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,5.9295,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot02.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,5.90526,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot03.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,5.94626,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot04.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,5.99362,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot05.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,6.02005,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot06.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,6.07423,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot07.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,6.05614,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot08.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,6.03766,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot09.png
+A,7,既有資料（論文表 6，訓練集）,8,4.5,6.09101,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T08\R\D4.5_shot10.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,6.78388,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot01.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,6.76133,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot02.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,6.81359,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot03.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,6.86086,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot04.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,6.92478,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot05.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,6.9877,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot06.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,6.97954,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot07.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,7.02681,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot08.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,7.09529,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot09.png
+A,7,既有資料（論文表 6，訓練集）,9,5.0,7.13878,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T09\R\D5.0_shot10.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.70197,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot01.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.74855,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot02.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.78103,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot03.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.85014,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot04.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.81025,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot05.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.77181,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot06.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.82434,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot07.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.88401,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot08.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,7.94466,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot09.png
+A,7,既有資料（論文表 6，訓練集）,10,5.5,8.03155,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T10\R\D5.5_shot10.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.22916,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot01.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.32616,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot02.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.45016,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot03.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.44877,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot04.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.51156,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot05.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.60829,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot06.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.66754,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot07.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.75612,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot08.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.70365,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot09.png
+A,7,既有資料（論文表 6，訓練集）,11,6.0,9.66623,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T11\R\D6.0_shot10.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.65428,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot01.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.59645,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot02.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.54084,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot03.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.61181,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot04.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.70966,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot05.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.79774,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot06.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.94658,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot07.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.91903,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot08.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,10.97352,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot09.png
+A,7,既有資料（論文表 6，訓練集）,12,6.5,11.08666,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T12\R\D6.5_shot10.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,10.8492,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot01.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,10.91466,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot02.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.01551,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot03.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.14814,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot04.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.2289,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot05.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.16339,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot06.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.15548,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot07.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.27385,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot08.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.35424,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot09.png
+A,7,既有資料（論文表 6，訓練集）,13,7.0,11.48558,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus700cm_f1.4_f22\T13\R\D7.0_shot10.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56196,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot01.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56437,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot02.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56506,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot03.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56858,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot04.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56493,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot05.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56459,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot06.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56706,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot07.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56791,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot08.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.56909,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot09.png
+A,7,既有資料（論文表 6，測試集）,1,1.2,0.57089,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T01\R\D1.2_shot10.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.61911,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot01.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.62032,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot02.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.62373,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot03.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.62752,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot04.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.62903,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot05.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.63014,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot06.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.6322,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot07.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.63522,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot08.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.63843,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot09.png
+A,7,既有資料（論文表 6，測試集）,2,1.7,0.64038,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T02\R\D1.7_shot10.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.12204,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot01.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.13038,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot02.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.13878,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot03.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.15423,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot04.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.14713,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot05.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.15861,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot06.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.16627,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot07.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.16684,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot08.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.178,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot09.png
+A,7,既有資料（論文表 6，測試集）,3,2.2,1.1763,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T03\R\D2.2_shot10.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.71153,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot01.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.72072,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot02.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.71644,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot03.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.70864,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot04.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.72039,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot05.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.72847,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot06.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.73611,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot07.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.75266,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot08.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.74509,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot09.png
+A,7,既有資料（論文表 6，測試集）,4,2.7,1.75517,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T04\R\D2.7_shot10.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.78718,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot01.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.77542,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot02.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.78542,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot03.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.80133,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot04.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.80643,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot05.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.81777,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot06.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.81359,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot07.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.80743,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot08.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.81637,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot09.png
+A,7,既有資料（論文表 6，測試集）,5,3.2,2.82858,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T05\R\D3.2_shot10.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.87557,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot01.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.89634,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot02.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.90323,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot03.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.924,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot04.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.94745,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot05.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.93916,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot06.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.9634,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot07.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.98246,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot08.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,3.99938,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot09.png
+A,7,既有資料（論文表 6，測試集）,6,3.7,4.01839,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T06\R\D3.7_shot10.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.93824,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot01.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.93866,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot02.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.95337,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot03.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.93738,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot04.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.91843,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot05.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.93586,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot06.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.94828,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot07.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.96691,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot08.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.99875,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot09.png
+A,7,既有資料（論文表 6，測試集）,7,4.2,4.9905,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T07\R\D4.2_shot10.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.54639,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot01.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.61239,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot02.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.5989,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot03.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.64422,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot04.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.69409,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot05.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.72761,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot06.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.79227,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot07.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.77336,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot08.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.74368,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot09.png
+A,7,既有資料（論文表 6，測試集）,8,4.7,6.80581,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T08\R\D4.7_shot10.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.25531,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot01.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.22885,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot02.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.27397,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot03.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.32072,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot04.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.37701,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot05.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.43905,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot06.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.43634,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot07.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.47831,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot08.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.54294,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot09.png
+A,7,既有資料（論文表 6，測試集）,9,5.2,7.58336,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T09\R\D5.2_shot10.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.73394,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot01.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.79718,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot02.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.84116,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot03.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.89912,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot04.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.86108,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot05.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.83039,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot06.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.89639,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot07.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,8.96184,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot08.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,9.04721,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot09.png
+A,7,既有資料（論文表 6，測試集）,10,5.7,9.15106,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T10\R\D5.7_shot10.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.25847,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot01.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.34194,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot02.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.48874,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot03.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.45129,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot04.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.50345,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot05.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.60717,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot06.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.63988,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot07.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.72251,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot08.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.68618,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot09.png
+A,7,既有資料（論文表 6，測試集）,11,6.2,10.64464,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T11\R\D6.2_shot10.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.46655,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot01.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.39099,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot02.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.32791,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot03.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.41047,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot04.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.49622,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot05.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.60166,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot06.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.75459,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot07.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.68699,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot08.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.75603,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot09.png
+A,7,既有資料（論文表 6，測試集）,12,6.7,11.85191,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus700cm_f1.4_f22\T12\R\D6.7_shot10.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.54949,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot01.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.54976,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot02.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.55376,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot03.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.55558,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot04.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.55421,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot05.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.55606,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot06.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.55798,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot07.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.56038,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot08.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.56138,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot09.png
+A,10,既有資料（論文表 6，訓練集）,1,1.0,0.56297,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.0_shot10.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.54767,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot01.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.54912,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot02.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.55113,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot03.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.55393,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot04.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.55697,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot05.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.56038,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot06.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.56234,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot07.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.56492,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot08.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.569,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot09.png
+A,10,既有資料（論文表 6，訓練集）,2,1.5,0.57213,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.5_shot10.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.91159,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot01.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.91064,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot02.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.91971,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot03.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.92754,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot04.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.93191,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot05.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.938,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot06.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.94449,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot07.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.95388,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot08.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.9602,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot09.png
+A,10,既有資料（論文表 6，訓練集）,3,2.0,0.95687,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.0_shot10.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.28273,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot01.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.29507,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot02.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.29642,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot03.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.29204,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot04.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.3008,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot05.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.30772,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot06.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.31564,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot07.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.32827,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot08.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.32423,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot09.png
+A,10,既有資料（論文表 6，訓練集）,4,2.5,1.33064,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.5_shot10.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.88968,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot01.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.8872,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot02.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.89112,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot03.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.90418,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot04.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.9132,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot05.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.92211,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot06.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.92151,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot07.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.92094,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot08.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.92593,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot09.png
+A,10,既有資料（論文表 6，訓練集）,5,3.0,1.93145,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.0_shot10.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.82169,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot01.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.82891,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot02.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.8327,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot03.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.84573,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot04.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.8648,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot05.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.86008,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot06.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.86853,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot07.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.8832,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot08.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.89642,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot09.png
+A,10,既有資料（論文表 6，訓練集）,6,3.5,2.90721,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.5_shot10.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.51157,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot01.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.5104,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot02.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.52249,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot03.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.51372,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot04.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.51227,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot05.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.52276,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot06.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.53667,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot07.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.5487,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot08.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.57885,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot09.png
+A,10,既有資料（論文表 6，訓練集）,7,4.0,3.56959,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.0_shot10.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.14893,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot01.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.18815,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot02.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.16729,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot03.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.20339,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot04.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.22789,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot05.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.23599,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot06.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.26445,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot07.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.25538,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot08.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.24741,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot09.png
+A,10,既有資料（論文表 6，訓練集）,8,4.5,4.28047,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.5_shot10.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.74209,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot01.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.71434,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot02.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.72096,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot03.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.72484,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot04.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.73892,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot05.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.76639,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot06.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.7454,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot07.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.75676,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot08.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.77804,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot09.png
+A,10,既有資料（論文表 6，訓練集）,9,5.0,4.79127,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.0_shot10.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.81012,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot01.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.84357,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot02.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.87194,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot03.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.9134,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot04.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.89712,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot05.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.88769,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot06.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.92591,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot07.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,5.96225,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot08.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,6.0042,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot09.png
+A,10,既有資料（論文表 6，訓練集）,10,5.5,6.06264,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.5_shot10.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,6.91281,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot01.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,6.95572,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot02.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.02023,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot03.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.02052,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot04.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.05474,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot05.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.10694,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot06.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.14389,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot07.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.18519,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot08.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.17167,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot09.png
+A,10,既有資料（論文表 6，訓練集）,11,6.0,7.16642,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.0_shot10.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,7.91049,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot01.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,7.8942,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot02.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,7.88603,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot03.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,7.94402,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot04.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,8.00464,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot05.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,8.06579,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot06.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,8.1377,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot07.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,8.14665,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot08.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,8.18816,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot09.png
+A,10,既有資料（論文表 6，訓練集）,12,6.5,8.26025,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.5_shot10.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.7958,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot01.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.8142,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot02.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.86662,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot03.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.91152,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot04.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.94862,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot05.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.91726,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot06.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.90489,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot07.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,8.95639,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot08.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,9.00682,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot09.png
+A,10,既有資料（論文表 6，訓練集）,13,7.0,9.06777,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Training_dataset_Focus1000cm_f1.4_f22.0\T13\R\D7.0_shot10.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.53353,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot01.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.52513,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot02.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.52461,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot03.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.52619,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot04.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.52778,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot05.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.53062,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot06.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.53302,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot07.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.535,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot08.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.54178,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot09.png
+A,10,既有資料（論文表 6，測試集）,1,1.2,0.54524,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T01\R\D1.2_shot10.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.60376,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot01.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.60491,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot02.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.60921,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot03.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.61205,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot04.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.61432,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot05.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.61561,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot06.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.61754,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot07.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.62185,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot08.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.62538,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot09.png
+A,10,既有資料（論文表 6，測試集）,2,1.7,0.62837,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T02\R\D1.7_shot10.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.10003,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot01.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.10794,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot02.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.11582,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot03.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.13114,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot04.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.12574,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot05.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.13624,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot06.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.14517,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot07.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.14451,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot08.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.15616,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot09.png
+A,10,既有資料（論文表 6，測試集）,3,2.2,1.15527,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T03\R\D2.2_shot10.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.51716,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot01.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.52951,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot02.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.52656,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot03.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.51091,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot04.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.52194,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot05.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.53152,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot06.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.54069,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot07.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.55494,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot08.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.54815,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot09.png
+A,10,既有資料（論文表 6，測試集）,4,2.7,1.55791,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T04\R\D2.7_shot10.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.22663,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot01.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.21859,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot02.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.22232,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot03.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.23883,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot04.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.24443,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot05.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.25439,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot06.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.25128,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot07.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.24963,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot08.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.25522,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot09.png
+A,10,既有資料（論文表 6，測試集）,5,3.2,2.26147,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T05\R\D3.2_shot10.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.16943,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot01.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.18628,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot02.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.18939,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot03.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.20684,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot04.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.22718,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot05.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.22193,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot06.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.24057,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot07.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.25031,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot08.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.26885,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot09.png
+A,10,既有資料（論文表 6，測試集）,6,3.7,3.28111,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T06\R\D3.7_shot10.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.62336,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot01.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.6311,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot02.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.64247,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot03.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.64348,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot04.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.62994,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot05.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.64297,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot06.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.64537,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot07.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.6623,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot08.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.68748,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot09.png
+A,10,既有資料（論文表 6，測試集）,7,4.2,3.68139,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T07\R\D4.2_shot10.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.32672,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot01.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.36109,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot02.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.338,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot03.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.3645,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot04.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.38515,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot05.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.39427,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot06.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.41656,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot07.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.40733,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot08.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.39492,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot09.png
+A,10,既有資料（論文表 6，測試集）,8,4.7,4.42165,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T08\R\D4.7_shot10.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.13321,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot01.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.10825,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot02.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.12365,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot03.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.13894,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot04.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.16501,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot05.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.19574,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot06.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.18418,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot07.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.20153,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot08.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.23357,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot09.png
+A,10,既有資料（論文表 6，測試集）,9,5.2,5.25368,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T09\R\D5.2_shot10.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.25052,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot01.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.29542,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot02.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.32818,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot03.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.36405,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot04.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.35676,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot05.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.34471,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot06.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.38542,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot07.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.42967,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot08.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.48149,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot09.png
+A,10,既有資料（論文表 6，測試集）,10,5.7,6.54609,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T10\R\D5.7_shot10.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,6.95619,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot01.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.00761,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot02.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.0728,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot03.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.06831,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot04.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.103,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot05.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.16375,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot06.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.20033,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot07.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.24776,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot08.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.2358,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot09.png
+A,10,既有資料（論文表 6，測試集）,11,6.2,7.21819,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T11\R\D6.2_shot10.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,7.90034,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot01.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,7.88181,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot02.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,7.86108,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot03.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,7.91477,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot04.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,7.97315,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot05.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,8.03595,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot06.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,8.11056,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot07.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,8.11677,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot08.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,8.16228,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot09.png
+A,10,既有資料（論文表 6，測試集）,12,6.7,8.23828,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\firetruck\Test_dataset_Focus1000cm_f1.4_f22.0\T12\R\D6.7_shot10.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.52861,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot01.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.5249,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot02.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.52754,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot03.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.5311,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot04.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.53422,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot05.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.53722,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot06.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.53814,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot07.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.5406,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot08.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.5516,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot09.png
+A,15,既有資料（論文校正集，白色車）,1,1.0,0.55441,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot10.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.54556,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot01.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.54742,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot02.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.54934,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot03.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.55247,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot04.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.55459,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot05.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.55683,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot06.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.55855,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot07.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.56218,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot08.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.56615,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot09.png
+A,15,既有資料（論文校正集，白色車）,2,1.5,0.56918,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D1.5_shot10.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.90635,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot01.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.9063,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot02.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.91456,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot03.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.92283,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot04.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.92591,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot05.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.93425,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot06.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.93949,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot07.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.94755,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot08.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.95472,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot09.png
+A,15,既有資料（論文校正集，白色車）,3,2.0,0.95165,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D2.0_shot10.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.26547,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot01.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.27854,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot02.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.28007,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot03.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.27883,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot04.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.2868,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot05.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.29309,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot06.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.30185,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot07.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.31218,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot08.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.30841,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot09.png
+A,15,既有資料（論文校正集，白色車）,4,2.5,1.315,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D2.5_shot10.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.71331,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot01.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.71444,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot02.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.7193,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot03.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.7304,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot04.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.74056,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot05.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.7482,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot06.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.75037,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot07.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.75055,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot08.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.75662,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot09.png
+A,15,既有資料（論文校正集，白色車）,5,3.0,1.75808,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D3.0_shot10.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.38686,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot01.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.39469,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot02.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.39633,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot03.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.40953,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot04.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.42307,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot05.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.41909,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot06.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.42409,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot07.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.43504,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot08.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.44839,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot09.png
+A,15,既有資料（論文校正集，白色車）,6,3.5,2.45598,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D3.5_shot10.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.90209,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot01.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.9043,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot02.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.91374,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot03.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.90838,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot04.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.90492,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot05.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.91521,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot06.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.92665,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot07.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.93617,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot08.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.96016,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot09.png
+A,15,既有資料（論文校正集，白色車）,7,4.0,2.95144,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D4.0_shot10.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.40149,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot01.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.43316,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot02.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.41187,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot03.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.4341,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot04.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.4561,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot05.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.45683,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot06.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.47622,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot07.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.46868,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot08.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.46037,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot09.png
+A,15,既有資料（論文校正集，白色車）,8,4.5,3.4841,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D4.5_shot10.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.78503,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot01.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.77655,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot02.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.79103,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot03.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.79772,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot04.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.80821,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot05.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.84131,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot06.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.82489,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot07.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.84518,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot08.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.86842,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot09.png
+A,15,既有資料（論文校正集，白色車）,9,5.0,3.88308,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D5.0_shot10.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.25562,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot01.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.27768,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot02.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.29502,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot03.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.32218,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot04.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.31594,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot05.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.31906,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot06.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.34392,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot07.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.36304,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot08.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.39021,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot09.png
+A,15,既有資料（論文校正集，白色車）,10,5.5,4.4332,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D5.5_shot10.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.75978,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot01.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.77003,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot02.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.79586,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot03.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.77888,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot04.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.79537,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot05.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.81603,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot06.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.82973,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot07.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.84361,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot08.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.84025,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot09.png
+A,15,既有資料（論文校正集，白色車）,11,6.0,4.82911,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D6.0_shot10.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,5.96434,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot01.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,5.94316,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot02.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,5.92215,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot03.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,5.93931,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot04.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,5.96654,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot05.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,5.99598,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot06.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,6.03988,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot07.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,6.03935,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot08.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,6.05953,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot09.png
+A,15,既有資料（論文校正集，白色車）,12,6.5,6.1037,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D6.5_shot10.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,6.91632,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot01.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,6.94575,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot02.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,6.99958,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot03.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,7.04997,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot04.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,7.08753,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot05.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,7.0801,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot06.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,7.08527,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot07.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,7.13528,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot08.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,7.1772,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot09.png
+A,15,既有資料（論文校正集，白色車）,13,7.0,7.23385,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\training\firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D7.0_shot10.png
+B,7,新渲染 1–13 m,1,1.0,0.57197,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T01\R\D1.0_shot01.png
+B,7,新渲染 1–13 m,1,1.0,0.57015,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T01\R\D1.0_shot02.png
+B,7,新渲染 1–13 m,1,1.0,0.57508,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T01\R\D1.0_shot03.png
+B,7,新渲染 1–13 m,2,2.0,0.95865,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T02\R\D2.0_shot01.png
+B,7,新渲染 1–13 m,2,2.0,0.95913,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T02\R\D2.0_shot02.png
+B,7,新渲染 1–13 m,2,2.0,0.96197,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T02\R\D2.0_shot03.png
+B,7,新渲染 1–13 m,3,3.0,2.31531,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T03\R\D3.0_shot01.png
+B,7,新渲染 1–13 m,3,3.0,2.30653,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T03\R\D3.0_shot02.png
+B,7,新渲染 1–13 m,3,3.0,2.30173,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T03\R\D3.0_shot03.png
+B,7,新渲染 1–13 m,4,4.0,4.45032,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T04\R\D4.0_shot01.png
+B,7,新渲染 1–13 m,4,4.0,4.42922,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T04\R\D4.0_shot02.png
+B,7,新渲染 1–13 m,4,4.0,4.40696,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T04\R\D4.0_shot03.png
+B,7,新渲染 1–13 m,5,5.0,6.93477,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T05\R\D5.0_shot01.png
+B,7,新渲染 1–13 m,5,5.0,6.91442,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T05\R\D5.0_shot02.png
+B,7,新渲染 1–13 m,5,5.0,6.88508,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T05\R\D5.0_shot03.png
+B,7,新渲染 1–13 m,6,6.0,9.7396,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T06\R\D6.0_shot01.png
+B,7,新渲染 1–13 m,6,6.0,9.65473,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T06\R\D6.0_shot02.png
+B,7,新渲染 1–13 m,6,6.0,9.61453,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T06\R\D6.0_shot03.png
+B,7,新渲染 1–13 m,7,7.0,11.38413,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T07\R\D7.0_shot01.png
+B,7,新渲染 1–13 m,7,7.0,11.28538,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T07\R\D7.0_shot02.png
+B,7,新渲染 1–13 m,7,7.0,11.2582,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T07\R\D7.0_shot03.png
+B,7,新渲染 1–13 m,8,8.0,11.29932,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T08\R\D8.0_shot01.png
+B,7,新渲染 1–13 m,8,8.0,11.24837,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T08\R\D8.0_shot02.png
+B,7,新渲染 1–13 m,8,8.0,11.19141,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T08\R\D8.0_shot03.png
+B,7,新渲染 1–13 m,9,9.0,10.80321,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T09\R\D9.0_shot01.png
+B,7,新渲染 1–13 m,9,9.0,10.767,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T09\R\D9.0_shot02.png
+B,7,新渲染 1–13 m,9,9.0,10.77411,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T09\R\D9.0_shot03.png
+B,7,新渲染 1–13 m,10,10.0,9.59498,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T10\R\D10.0_shot01.png
+B,7,新渲染 1–13 m,10,10.0,9.58662,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T10\R\D10.0_shot02.png
+B,7,新渲染 1–13 m,10,10.0,9.59715,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T10\R\D10.0_shot03.png
+B,7,新渲染 1–13 m,11,11.0,9.66079,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T11\R\D11.0_shot01.png
+B,7,新渲染 1–13 m,11,11.0,9.66269,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T11\R\D11.0_shot02.png
+B,7,新渲染 1–13 m,11,11.0,9.66938,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T11\R\D11.0_shot03.png
+B,7,新渲染 1–13 m,12,12.0,9.68069,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T12\R\D12.0_shot01.png
+B,7,新渲染 1–13 m,12,12.0,9.67562,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T12\R\D12.0_shot02.png
+B,7,新渲染 1–13 m,12,12.0,9.69784,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T12\R\D12.0_shot03.png
+B,7,新渲染 1–13 m,13,13.0,9.56039,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T13\R\D13.0_shot01.png
+B,7,新渲染 1–13 m,13,13.0,9.55898,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T13\R\D13.0_shot02.png
+B,7,新渲染 1–13 m,13,13.0,9.5607,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus700_firetruck_white\Test_dataset_Focus700cm_f1.4_f22.0\T13\R\D13.0_shot03.png
+B,15,新渲染 1–13 m,1,1.0,0.54597,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot01.png
+B,15,新渲染 1–13 m,1,1.0,0.54537,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot02.png
+B,15,新渲染 1–13 m,1,1.0,0.54881,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T01\R\D1.0_shot03.png
+B,15,新渲染 1–13 m,2,2.0,0.94107,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D2.0_shot01.png
+B,15,新渲染 1–13 m,2,2.0,0.94076,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D2.0_shot02.png
+B,15,新渲染 1–13 m,2,2.0,0.94355,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T02\R\D2.0_shot03.png
+B,15,新渲染 1–13 m,3,3.0,1.79872,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D3.0_shot01.png
+B,15,新渲染 1–13 m,3,3.0,1.79991,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D3.0_shot02.png
+B,15,新渲染 1–13 m,3,3.0,1.80113,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T03\R\D3.0_shot03.png
+B,15,新渲染 1–13 m,4,4.0,3.12933,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D4.0_shot01.png
+B,15,新渲染 1–13 m,4,4.0,3.1169,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D4.0_shot02.png
+B,15,新渲染 1–13 m,4,4.0,3.10826,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T04\R\D4.0_shot03.png
+B,15,新渲染 1–13 m,5,5.0,4.24424,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D5.0_shot01.png
+B,15,新渲染 1–13 m,5,5.0,4.23657,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D5.0_shot02.png
+B,15,新渲染 1–13 m,5,5.0,4.21875,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T05\R\D5.0_shot03.png
+B,15,新渲染 1–13 m,6,6.0,5.25213,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D6.0_shot01.png
+B,15,新渲染 1–13 m,6,6.0,5.23523,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D6.0_shot02.png
+B,15,新渲染 1–13 m,6,6.0,5.22574,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T06\R\D6.0_shot03.png
+B,15,新渲染 1–13 m,7,7.0,7.74451,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D7.0_shot01.png
+B,15,新渲染 1–13 m,7,7.0,7.71214,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D7.0_shot02.png
+B,15,新渲染 1–13 m,7,7.0,7.71067,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T07\R\D7.0_shot03.png
+B,15,新渲染 1–13 m,8,8.0,9.15395,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D8.0_shot01.png
+B,15,新渲染 1–13 m,8,8.0,9.14203,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D8.0_shot02.png
+B,15,新渲染 1–13 m,8,8.0,9.13136,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T08\R\D8.0_shot03.png
+B,15,新渲染 1–13 m,9,9.0,10.33834,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D9.0_shot01.png
+B,15,新渲染 1–13 m,9,9.0,10.29965,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D9.0_shot02.png
+B,15,新渲染 1–13 m,9,9.0,10.3035,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T09\R\D9.0_shot03.png
+B,15,新渲染 1–13 m,10,10.0,11.69469,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D10.0_shot01.png
+B,15,新渲染 1–13 m,10,10.0,11.66072,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D10.0_shot02.png
+B,15,新渲染 1–13 m,10,10.0,11.64869,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T10\R\D10.0_shot03.png
+B,15,新渲染 1–13 m,11,11.0,13.08602,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D11.0_shot01.png
+B,15,新渲染 1–13 m,11,11.0,13.04429,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D11.0_shot02.png
+B,15,新渲染 1–13 m,11,11.0,13.02311,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T11\R\D11.0_shot03.png
+B,15,新渲染 1–13 m,12,12.0,14.45528,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D12.0_shot01.png
+B,15,新渲染 1–13 m,12,12.0,14.3909,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D12.0_shot02.png
+B,15,新渲染 1–13 m,12,12.0,14.35907,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T12\R\D12.0_shot03.png
+B,15,新渲染 1–13 m,13,13.0,15.81748,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D13.0_shot01.png
+B,15,新渲染 1–13 m,13,13.0,15.74934,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D13.0_shot02.png
+B,15,新渲染 1–13 m,13,13.0,15.69919,D:\Carla-0.10.0-Win64-Shipping\Carla-0.10.0-Win64-Shipping\datas\multivehicle\focus1500_firetruck_white\Test_dataset_Focus1500cm_f1.4_f22.0\T13\R\D13.0_shot03.png

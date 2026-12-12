@@ -1,5 +1,13 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #16 對焦 7 m vs 15 m 實測清晰度曲線
+
+執行者：Claude（實驗室主機，/loop）
+
+- `scripts/gen_multivehicle.py` 新增 `--focus` 參數（預設 1500 cm 不變），新渲染白色消防車在對焦 7 m／15 m 下 1–13 m 的影像。
+- 新增 `scripts/focus_sigma.py`，以及 `results/focus_sigma.csv`、`focus_sigma_summary.json`、`fig_16_*.png`。RESULTS 補充 AE。
+- 結果：對焦 7 m 時 6 m 與 11 m 的 σ 幾乎相同（散焦歧義）；對焦 15 m 時 1–13 m 嚴格單調。
+
 ## 2026-12-12｜issue #12 連續動態影片（鳥瞰／相機視角／旋轉）
 
 執行者：Claude（實驗室主機，/loop）
