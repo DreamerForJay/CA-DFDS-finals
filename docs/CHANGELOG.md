@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #5 低階硬體計時與加速
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/timing_platforms.py`（可在其他電腦獨立執行）與 `results/timing_platforms.json`。RESULTS 補充 AB。
+- 256³ CIECAM02 查表與精確版完全相同；只用 CPU 4 執行緒時為 49.5 ms／張（約 20 FPS，相機串流情境）。縮成 1024×768 會讓 RMSE 由 0.337 變為 0.436 m，不建議。筆電與 Jetson 未量測。
+
 ## 2026-12-12｜issue #4 依車種自動選擇校正曲線
 
 執行者：Claude（實驗室主機，/loop）
