@@ -1,0 +1,92 @@
+{
+ "results": {
+  "gdefault_std": {
+   "gray": {
+    "rmse_m": 0.4223,
+    "calib_r2": 0.9455,
+    "n": 240,
+    "red": 0.3019,
+    "green": 0.3092,
+    "blue": 0.3215,
+    "black": 0.6506
+   },
+   "cadfds": {
+    "rmse_m": 0.3985,
+    "calib_r2": 0.9536,
+    "n": 240,
+    "red": 0.3578,
+    "green": 0.2744,
+    "blue": 0.2993,
+    "black": 0.5852
+   },
+   "jonly": {
+    "rmse_m": 0.3765,
+    "calib_r2": 0.9572,
+    "n": 240,
+    "red": 0.316,
+    "green": 0.2741,
+    "blue": 0.2485,
+    "black": 0.5747
+   }
+  },
+  "g1.0_std": {
+   "gray": {
+    "rmse_m": 0.4314,
+    "calib_r2": 0.9658,
+    "n": 240,
+    "red": 0.3191,
+    "green": 0.2064,
+    "blue": 0.5041,
+    "black": 0.5882
+   },
+   "cadfds": {
+    "rmse_m": 0.422,
+    "calib_r2": 0.9716,
+    "n": 240,
+    "red": 0.414,
+    "green": 0.1829,
+    "blue": 0.4851,
+    "black": 0.5215
+   },
+   "jonly": {
+    "rmse_m": 0.3841,
+    "calib_r2": 0.9748,
+    "n": 240,
+    "red": 0.354,
+    "green": 0.162,
+    "blue": 0.4246,
+    "black": 0.5082
+   }
+  },
+  "g1.0_lin": {
+   "gray": {
+    "rmse_m": 0.4399,
+    "calib_r2": 0.965,
+    "n": 240,
+    "red": 0.2918,
+    "green": 0.1952,
+    "blue": 0.5468,
+    "black": 0.5931
+   },
+   "cadfds": {
+    "rmse_m": 0.7987,
+    "calib_r2": 0.8453,
+    "n": 240,
+    "red": 0.6731,
+    "green": 0.5015,
+    "blue": 0.8682,
+    "black": 1.0457
+   },
+   "jonly": {
+    "rmse_m": 0.726,
+    "calib_r2": 0.849,
+    "n": 240,
+    "red": 0.5213,
+    "green": 0.5069,
+    "blue": 0.7058,
+    "black": 1.0399
+   }
+  }
+ },
+ "note": "gdefault = CARLA 0.10 default camera gamma (attribute value 1.2); g1.0 = gamma 1.0 render. std = paper pipeline (sRGB decode); lin = no decode, linear-luminance grayscale. Exact CARLA masks, 5 shots."
+}

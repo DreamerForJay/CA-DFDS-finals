@@ -1,5 +1,13 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #9 gamma 1.0 實際重新渲染
+
+執行者：Claude（實驗室主機，/loop）
+
+- `scripts/gen_multivehicle.py` 新增 `--gamma`。新渲染消防車 gamma 1.0 與預設值兩組（校正 3 色＋測試 4 色，精確遮罩），新增 `scripts/gamma10_eval.py`、`results/gamma10_render*.csv/json`。RESULTS 補充 AF。
+- CARLA 0.10 相機預設 gamma 為 1.2（不是 2.2）。實際渲染下 CA-DFDS 仍略優於灰階（0.399 vs 0.422；gamma 1.0 時 0.422 vs 0.431），補充 O 的結論沒有重現。只用 J 一直最好。
+- 線性管線（不解碼）會讓 CA-DFDS 惡化到 0.799 m，不建議。
+
 ## 2026-12-12｜issue #16 對焦 7 m vs 15 m 實測清晰度曲線
 
 執行者：Claude（實驗室主機，/loop）

@@ -27,6 +27,7 @@ FOCAL_MM, SENSOR_MM, FOCUS_CM = 40.0, 36.0, 1500.0
 W, H = 2048, 1536
 CAM_X, CAM_Z = 4.0, 0.8
 VEHICLE_TAGS = {14, 15, 16, 17, 18, 19}     # CARLA semantic tags: car, truck, bus, train, motorcycle, bicycle
+GAMMA = None
 FOV = math.degrees(2 * math.atan(SENSOR_MM / (2 * FOCAL_MM)))
 
 
@@ -35,6 +36,8 @@ def rgb_cam(bl, fstop):
     for k, v in (('image_size_x', W), ('image_size_y', H), ('sensor_tick', 0.0), ('fov', FOV), ('focal_distance', FOCUS_CM),
                  ('fstop', fstop), ('shutter_speed', 60.0), ('iso', 100.0), ('exposure_mode', 'histogram'), ('blur_amount', 1.0)):
         b.set_attribute(k, str(v))
+    if GAMMA is not None:
+        b.set_attribute('gamma', str(GAMMA))
     return b
 
 
@@ -63,10 +66,11 @@ def main():
     ap.add_argument('--set', choices=['test', 'calib'], required=True)
     ap.add_argument('--shots', type=int, default=10)
     ap.add_argument('--distances', type=float, nargs='*')
+    ap.add_argument('--gamma', type=float, default=None, help='camera gamma attribute (CARLA 0.10 default 1.2 if not set; issue #9 uses 1.0)')
     ap.add_argument('--focus', type=float, default=1500.0, help='focal distance in cm (default 1500 = paper setting; issue #16 also uses 700)')
     a = ap.parse_args()
-    global FOCUS_CM
-    FOCUS_CM = a.focus
+    global FOCUS_CM, GAMMA
+    FOCUS_CM = a.focus; GAMMA = a.gamma
     cname, crgb = a.color.split('=')
     dists = a.distances or ([round(1.2 + 0.5 * i, 1) for i in range(13)] if a.set == 'test' else [round(1.0 + 0.5 * i, 1) for i in range(13)])
     kind = 'Test' if a.set == 'test' else 'Training'
@@ -85,7 +89,7 @@ def main():
     settings = world.get_settings(); settings.synchronous_mode = True; settings.fixed_delta_seconds = 0.05
     world.apply_settings(settings)
     actors = []; npc = None; meta = dict(vehicle=a.vehicle, name=a.name, color=cname, rgb=crgb, set=a.set, map=world.get_map().name,
-                                          fov_deg=FOV, focus_cm=FOCUS_CM, apertures=APERTURES, shots=a.shots, distances=[], created=time.strftime('%Y-%m-%d %H:%M'))
+                                          fov_deg=FOV, focus_cm=FOCUS_CM, gamma=GAMMA if GAMMA is not None else 'default (CARLA 0.10: 1.2)', apertures=APERTURES, shots=a.shots, distances=[], created=time.strftime('%Y-%m-%d %H:%M'))
     try:
         ego_bp = bl.find('vehicle.firetruck.actors')          # ego only carries the cameras (as in get_dataset2.py)
         ego = None
