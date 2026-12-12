@@ -1,0 +1,82 @@
+{
+ "selected": [
+  {
+   "color": "black",
+   "t": 2,
+   "gt_m": 1.7,
+   "gray_m": 1.4495,
+   "cadfds_m": 1.6884,
+   "improvement_m": 0.2389,
+   "path": "d:/Carla-0.10.0-Win64-Shipping/Carla-0.10.0-Win64-Shipping/datas/firetruck_black/Test_dataset_Focus1500cm_f1.4_f22.0\\T02\\R\\D1.7_shot01.png",
+   "role": "CA-DFDS better"
+  },
+  {
+   "color": "black",
+   "t": 7,
+   "gt_m": 4.2,
+   "gray_m": 5.168,
+   "cadfds_m": 5.0164,
+   "improvement_m": 0.1516,
+   "path": "d:/Carla-0.10.0-Win64-Shipping/Carla-0.10.0-Win64-Shipping/datas/firetruck_black/Test_dataset_Focus1500cm_f1.4_f22.0\\T07\\R\\D4.2_shot10.png",
+   "role": "CA-DFDS better"
+  },
+  {
+   "color": "black",
+   "t": 8,
+   "gt_m": 4.7,
+   "gray_m": 5.6388,
+   "cadfds_m": 5.4918,
+   "improvement_m": 0.1471,
+   "path": "d:/Carla-0.10.0-Win64-Shipping/Carla-0.10.0-Win64-Shipping/datas/firetruck_black/Test_dataset_Focus1500cm_f1.4_f22.0\\T08\\R\\D4.7_shot10.png",
+   "role": "CA-DFDS better"
+  },
+  {
+   "color": "green",
+   "t": 3,
+   "gt_m": 2.2,
+   "gray_m": 2.1329,
+   "cadfds_m": 1.9673,
+   "improvement_m": -0.1656,
+   "path": "d:/Carla-0.10.0-Win64-Shipping/Carla-0.10.0-Win64-Shipping/datas/firetruck_green/Test_dataset_Focus1500cm_f1.4_f22.0\\T03\\R\\D2.2_shot07.png",
+   "role": "grayscale better"
+  }
+ ],
+ "rmse_by_color": {
+  "blue": {
+   "gray": 0.3925944321414734,
+   "j": 0.30695911810640314,
+   "ca": 0.3479179991151064
+  },
+  "black": {
+   "gray": 0.5405878156191983,
+   "j": 0.4580631372678006,
+   "ca": 0.4683556669425503
+  }
+ },
+ "profile": {
+  "stripe": {
+   "row": 1096,
+   "x": [
+    514,
+    1448
+   ],
+   "gray_mean": 0.2917,
+   "ciecam_mean": 0.1162,
+   "Y_mean": 44.55
+  },
+  "dark": {
+   "row": 863,
+   "x": [
+    10,
+    944
+   ],
+   "gray_mean": 0.1772,
+   "ciecam_mean": 0.1067,
+   "Y_mean": 11.7
+  },
+  "dark_to_stripe_ratio": {
+   "gray": 0.607,
+   "ciecam": 0.918
+  }
+ }
+}

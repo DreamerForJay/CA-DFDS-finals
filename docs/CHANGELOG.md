@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #14 灰階 vs CIECAM02 對照圖
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/fig_gray_vs_ciecam.py`，以及 `results/fig_14_*.png`、`fig_14_summary.json`。RESULTS 補充 Y。
+- 結果：黑色車 1.7 m 灰階誤差 −0.25 → CA-DFDS −0.01 m；藍／黑色車整體改善，但紅／綠色車灰階較好，已如實呈現。
+
 ## 2026-12-12｜issue #13 有無分割遮罩對照
 
 執行者：Claude（實驗室主機，/loop）

@@ -735,3 +735,31 @@
   - `results/ablation_mask_summary.json`
   - `results/fig_13_mask_region.png`
   - `results/fig_13_mask_rmse.png`（300 dpi、白底）
+
+## 補充 Y｜灰階 vs CIECAM02 對照圖（issue #14，簡報用）（2026-12-12）
+
+- 指令：`.venv-cadfds/Scripts/python.exe scripts/fig_gray_vs_ciecam.py`。只用既有特徵與校正曲線，數字與 `results/method_comparison_per_image.csv` 相同（手繪遮罩、白／灰／黑校正）。
+- 挑選：480 張中 CA-DFDS 相對灰階改善最多的藍／黑色車 3 張（不同距離；結果都是黑色車），以及灰階改善最多的紅／綠色車 1 張。
+
+| 影像 | 灰階估測（誤差） | CA-DFDS 估測（誤差） | 角色 |
+|---|---|---|---|
+| black 1.7 m（T02） | 1.45（-0.25） | 1.69（-0.01） | CA-DFDS better |
+| black 4.2 m（T07） | 5.17（+0.97） | 5.02（+0.82） | CA-DFDS better |
+| black 4.7 m（T08） | 5.64（+0.94） | 5.49（+0.79） | CA-DFDS better |
+| green 2.2 m（T03） | 2.13（-0.07） | 1.97（-0.23） | grayscale better |
+
+- 各距離誤差（每點 10 張）：
+  - 藍色車整體：灰階 0.393、只用 J 0.307、CA-DFDS 0.348 m
+  - 黑色車整體：灰階 0.541、只用 J 0.458、CA-DFDS 0.468 m
+  - CA-DFDS 的改善主要在 3.7–5.7 m；1.2 m 黑色車反而較差。只用 J 與 CA-DFDS 很接近，與既有消融一致。
+- 邊緣剖面（黑色車 1.7 m）：
+  - 條紋邊緣：兩者都有明顯反應。
+  - 暗部面板：只有幾個灰階值的細小變化，灰階拉普拉斯幾乎沒有反應；CIECAM02 加權因 J 在暗部的非線性曲線放大了這些差異而有反應。暗部相對條紋的平均反應：灰階 0.61 倍、CIECAM02 0.92 倍。
+  - 這是單張示意，可以說明黑色車上的差異，但不是統計證明。
+- 注意：紅、綠色車灰階整體反而較好（紅 0.216 vs 0.276、綠 0.174 vs 0.196 m），簡報不要寫成「CIECAM02 全面優於灰階」。
+- 檔案（300 dpi、白底）：
+  - `results/fig_14_gray_vs_ciecam.png`
+  - `results/fig_14_err_vs_dist_blue.png`
+  - `results/fig_14_err_vs_dist_black.png`
+  - `results/fig_14_edge_profile.png`
+  - `results/fig_14_summary.json`
