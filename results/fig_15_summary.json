@@ -1,0 +1,29 @@
+{
+ "samples": [
+  {
+   "gt_m": 1.2,
+   "sigma": 0.5493,
+   "pred_m": 1.3702,
+   "steps_json_sigma": 0.5493,
+   "steps_json_pred_m": 1.3702,
+   "image": "D:\\Carla-0.10.0-Win64-Shipping\\Carla-0.10.0-Win64-Shipping\\datas\\firetruck_red\\Test_dataset_Focus1500cm_f1.4_f22.0\\T01\\R\\D1.2_shot01.png"
+  },
+  {
+   "gt_m": 3.7,
+   "sigma": 2.8257,
+   "pred_m": 3.7355,
+   "steps_json_sigma": 2.8257,
+   "steps_json_pred_m": 3.7355,
+   "image": "D:\\Carla-0.10.0-Win64-Shipping\\Carla-0.10.0-Win64-Shipping\\datas\\firetruck_red\\Test_dataset_Focus1500cm_f1.4_f22.0\\T06\\R\\D3.7_shot01.png"
+  },
+  {
+   "gt_m": 6.7,
+   "sigma": 6.7671,
+   "pred_m": 6.2304,
+   "steps_json_sigma": 6.7671,
+   "steps_json_pred_m": 6.2304,
+   "image": "D:\\Carla-0.10.0-Win64-Shipping\\Carla-0.10.0-Win64-Shipping\\datas\\firetruck_red\\Test_dataset_Focus1500cm_f1.4_f22.0\\T12\\R\\D6.7_shot01.png"
+  }
+ ],
+ "sharpness_vmax": 14.208131178905273
+}

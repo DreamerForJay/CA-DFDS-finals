@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #15 白底推論流程圖
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/fig_pipeline_3dist.py`，以及 `results/fig_15_pipeline_3dist.png`、`fig_15_curve_with_samples.png`、`fig_15_summary.json`。RESULTS 補充 Z。
+- 數字與 C-C1 `steps.json` 一致。
+
 ## 2026-12-12｜issue #14 灰階 vs CIECAM02 對照圖
 
 執行者：Claude（實驗室主機，/loop）

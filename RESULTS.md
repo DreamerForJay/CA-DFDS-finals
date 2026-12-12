@@ -763,3 +763,23 @@
   - `results/fig_14_err_vs_dist_black.png`
   - `results/fig_14_edge_profile.png`
   - `results/fig_14_summary.json`
+
+## 補充 Z｜白底推論流程圖與校正曲線標點（issue #15，簡報用）（2026-12-12）
+
+- 指令：`.venv-cadfds/Scripts/python.exe scripts/fig_pipeline_3dist.py`（cadfds_core CPU 版，與已發表特徵相同的函式）。
+- 樣本同 C-C1：紅色消防車 T01／T06／T12 shot01，手繪遮罩，論文權重，`opt` 曲線。σ 與估測值和 `results/demo/C-C1_input_output/steps.json` 完全一致：
+
+| 真實距離 | σ | 估測 | 誤差 |
+|---|---|---|---|
+| 1.2 m | 0.549 | 1.37 m | +0.17 m |
+| 3.7 m | 2.826 | 3.74 m | +0.04 m |
+| 6.7 m | 6.767 | 6.23 m | −0.47 m |
+
+- `results/fig_15_pipeline_3dist.png`（16:7，300 dpi，白底）：
+  - 三列分別是 1.2／3.7／6.7 m，欄位依序為輸入、遮罩、J、a_c、b_c、加權拉普拉斯清晰度，最後一欄是 σ 與估測。
+  - 三列共用同一色階（J 0–100、a_c／b_c −50–50、清晰度 0–14.2 平方根色階），可以直接看出越遠越清晰（對焦 15 m）。
+  - 1.2 m 時車子占滿整個畫面（遮罩是全畫面）。
+- `results/fig_15_curve_with_samples.png`：
+  - 白／灰／黑校正點（每距離 10 張平均 σ），以及二次曲線（R² 0.942）。
+  - 三個紅色車樣本以紅點＋虛線標在曲線上。紅色車不在校正集。
+- 同時附 `results/fig_15_summary.json`。
