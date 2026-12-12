@@ -1,0 +1,154 @@
+{
+ "rmse_all_colors": {
+  "A_firetruck": {
+   "firetruck": 0.3372,
+   "sedan_charger": 1.5775,
+   "suv_patrol": 1.0584,
+   "truck_ambulance": 1.1294,
+   "truck_carlacola": 0.5272,
+   "mean_over_vehicles": 0.9259
+  },
+  "D_pooled_LOVO": {
+   "firetruck": 1.1316,
+   "sedan_charger": 0.9362,
+   "suv_patrol": 0.4954,
+   "truck_ambulance": 0.5763,
+   "truck_carlacola": 0.5158,
+   "mean_over_vehicles": 0.7311
+  },
+  "B_own_oracle": {
+   "firetruck": 0.3372,
+   "sedan_charger": 0.4693,
+   "suv_patrol": 0.2678,
+   "truck_ambulance": 0.1729,
+   "mean_over_vehicles": 0.3118
+  },
+  "S1_yolo_class": {
+   "firetruck": 1.05,
+   "sedan_charger": 0.9362,
+   "suv_patrol": 0.6225,
+   "truck_ambulance": 0.7169,
+   "truck_carlacola": 0.3939,
+   "mean_over_vehicles": 0.7439
+  },
+  "S2_texture_match": {
+   "firetruck": 0.9785,
+   "sedan_charger": 0.8252,
+   "suv_patrol": 0.7645,
+   "truck_ambulance": 1.0993,
+   "truck_carlacola": 0.501,
+   "mean_over_vehicles": 0.8337
+  },
+  "S3_sigma_over_texture": {
+   "firetruck": 1.4098,
+   "sedan_charger": 1.816,
+   "suv_patrol": 0.9735,
+   "truck_ambulance": 1.4875,
+   "truck_carlacola": 1.2821,
+   "mean_over_vehicles": 1.3938
+  },
+  "lib_D_pooled_all": {
+   "firetruck": 0.831,
+   "sedan_charger": 0.7849,
+   "suv_patrol": 0.4442,
+   "truck_ambulance": 0.3668,
+   "truck_carlacola": 0.5158,
+   "mean_over_vehicles": 0.5885
+  },
+  "lib_S1_yolo_class": {
+   "firetruck": 0.7181,
+   "sedan_charger": 0.4795,
+   "suv_patrol": 0.5187,
+   "truck_ambulance": 0.4422,
+   "truck_carlacola": 0.3939,
+   "mean_over_vehicles": 0.5105
+  },
+  "lib_S2_texture_match": {
+   "firetruck": 0.8246,
+   "sedan_charger": 0.6704,
+   "suv_patrol": 0.4585,
+   "truck_ambulance": 0.4634,
+   "truck_carlacola": 0.501,
+   "mean_over_vehicles": 0.5836
+  },
+  "lib_S3_sigma_over_texture": {
+   "firetruck": 1.2283,
+   "sedan_charger": 1.4065,
+   "suv_patrol": 0.8096,
+   "truck_ambulance": 1.202,
+   "truck_carlacola": 1.2821,
+   "mean_over_vehicles": 1.1857
+  }
+ },
+ "yolo_majority_class": {
+  "firetruck": "truck",
+  "sedan_charger": "car",
+  "suv_patrol": "truck",
+  "truck_ambulance": "truck",
+  "truck_carlacola": "truck"
+ },
+ "s2_texture_picks": {
+  "firetruck": {
+   "sedan_charger": 30,
+   "suv_patrol": 193,
+   "truck_ambulance": 257
+  },
+  "sedan_charger": {
+   "firetruck": 54,
+   "suv_patrol": 304,
+   "truck_ambulance": 32
+  },
+  "suv_patrol": {
+   "sedan_charger": 254,
+   "firetruck": 136
+  },
+  "truck_ambulance": {
+   "sedan_charger": 114,
+   "firetruck": 220,
+   "suv_patrol": 56
+  },
+  "truck_carlacola": {
+   "sedan_charger": 20,
+   "firetruck": 46,
+   "suv_patrol": 30,
+   "truck_ambulance": 34
+  }
+ },
+ "library_s2_texture_picks": {
+  "firetruck": {
+   "sedan_charger": 30,
+   "firetruck": 194,
+   "suv_patrol": 110,
+   "truck_ambulance": 146
+  },
+  "sedan_charger": {
+   "sedan_charger": 214,
+   "firetruck": 49,
+   "truck_ambulance": 29,
+   "suv_patrol": 98
+  },
+  "suv_patrol": {
+   "firetruck": 36,
+   "sedan_charger": 71,
+   "suv_patrol": 283
+  },
+  "truck_ambulance": {
+   "firetruck": 57,
+   "suv_patrol": 10,
+   "truck_ambulance": 323
+  },
+  "truck_carlacola": {
+   "sedan_charger": 20,
+   "firetruck": 46,
+   "suv_patrol": 30,
+   "truck_ambulance": 34
+  }
+ },
+ "library_s2_accuracy": {
+  "firetruck": 0.404,
+  "sedan_charger": 0.549,
+  "suv_patrol": 0.726,
+  "truck_ambulance": 0.828
+ },
+ "note": "LOVO: held-out vehicle never used for calibration (except B = oracle reference). CA-DFDS paper weights. firetruck test = 4 colours × T01–T12 (hand masks); other vehicles = exact CARLA masks, T01–T13."
+}

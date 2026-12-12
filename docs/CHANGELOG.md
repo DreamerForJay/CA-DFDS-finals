@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #4 依車種自動選擇校正曲線
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/vehicle_select_prep.py`、`scripts/vehicle_select.py`，以及 `results/vehicle_select*.csv/json`、`vehicle_yolo_classes.csv`、`features/texture_f22_firetruck_*.npz`。RESULTS 補充 AA。
+- 結果：車種已在曲線庫時，YOLO 類別選曲線平均 0.510 m（合併 0.589、人工指定 0.312 m）。未見過的車種時，沒有方法勝過合併曲線（0.731 m）。σ÷紋理不建議。
+
 ## 2026-12-12｜issue #15 白底推論流程圖
 
 執行者：Claude（實驗室主機，/loop）
