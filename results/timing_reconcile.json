@@ -1,0 +1,145 @@
+{
+ "M_fp32_full": {
+  "read": {
+   "mean_ms": 45.05,
+   "median_ms": 47.89,
+   "min_ms": 23.91,
+   "max_ms": 54.06
+  },
+  "mask_load": {
+   "mean_ms": 4.28,
+   "median_ms": 4.18,
+   "min_ms": 4.05,
+   "max_ms": 5.79
+  },
+  "crop": {
+   "mean_ms": 0.0,
+   "median_ms": 0.0,
+   "min_ms": 0.0,
+   "max_ms": 0.0
+  },
+  "blur": {
+   "mean_ms": 5.55,
+   "median_ms": 5.8,
+   "min_ms": 2.15,
+   "max_ms": 7.63
+  },
+  "upload": {
+   "mean_ms": 8.78,
+   "median_ms": 8.49,
+   "min_ms": 7.89,
+   "max_ms": 13.96
+  },
+  "ciecam02": {
+   "mean_ms": 4.91,
+   "median_ms": 5.02,
+   "min_ms": 2.68,
+   "max_ms": 6.34
+  },
+  "laplacian_cov": {
+   "mean_ms": 5.15,
+   "median_ms": 4.6,
+   "min_ms": 2.74,
+   "max_ms": 9.88
+  },
+  "curve": {
+   "mean_ms": 0.06,
+   "median_ms": 0.06,
+   "min_ms": 0.06,
+   "max_ms": 0.1
+  },
+  "total": {
+   "mean_ms": 73.78,
+   "median_ms": 76.82,
+   "min_ms": 54.21,
+   "max_ms": 83.02
+  },
+  "fps": 13.55
+ },
+ "M_fp32_crop": {
+  "read": {
+   "mean_ms": 44.8,
+   "median_ms": 49.25,
+   "min_ms": 24.51,
+   "max_ms": 52.7
+  },
+  "mask_load": {
+   "mean_ms": 4.28,
+   "median_ms": 4.26,
+   "min_ms": 4.05,
+   "max_ms": 4.75
+  },
+  "crop": {
+   "mean_ms": 13.78,
+   "median_ms": 13.01,
+   "min_ms": 8.34,
+   "max_ms": 23.67
+  },
+  "blur": {
+   "mean_ms": 2.35,
+   "median_ms": 1.41,
+   "min_ms": 0.71,
+   "max_ms": 6.45
+  },
+  "upload": {
+   "mean_ms": 5.24,
+   "median_ms": 5.1,
+   "min_ms": 2.53,
+   "max_ms": 8.93
+  },
+  "ciecam02": {
+   "mean_ms": 2.53,
+   "median_ms": 2.11,
+   "min_ms": 1.06,
+   "max_ms": 5.28
+  },
+  "laplacian_cov": {
+   "mean_ms": 4.96,
+   "median_ms": 4.29,
+   "min_ms": 2.45,
+   "max_ms": 10.68
+  },
+  "curve": {
+   "mean_ms": 0.06,
+   "median_ms": 0.06,
+   "min_ms": 0.05,
+   "max_ms": 0.06
+  },
+  "total": {
+   "mean_ms": 78.0,
+   "median_ms": 77.23,
+   "min_ms": 71.27,
+   "max_ms": 85.5
+  },
+  "fps": 12.82
+ },
+ "AB_exact_cuda_median_ms": {
+  "read": 49.49,
+  "mask": 4.25,
+  "crop": 12.7,
+  "blur": 0.88,
+  "ciecam02": 8.05,
+  "lap_cov": 4.35,
+  "curve": 0.03,
+  "total_file": 77.8,
+  "total_memory": 25.68
+ },
+ "AG_cadfds": {
+  "read": {
+   "median_ms": 48.83,
+   "mean_ms": 44.6
+  },
+  "total": {
+   "median_ms": 73.76,
+   "mean_ms": 73.94
+  },
+  "n": 30
+ },
+ "protocols": {
+  "M (slide p.18)": "full frame (no crop); timer = read + mask load + blur + upload + CIECAM02 + Laplacian/cov + curve; sync around upload and CIECAM02; mean over 30 images is the slide number (70.9 ms = 14.1 FPS), median also reported",
+  "AB (#5)": "crop to mask box; timer = read + mask load + crop + blur + (upload + CIECAM02) + Laplacian/cov + curve; median",
+  "AG (#17)": "crop; mask preloaded (NOT in timer); timer = read + crop + blur + upload + CIECAM02 + Laplacian/cov + curve; mean over all 480 images (here re-run on the same 30)"
+ },
+ "images": "firetruck_red test, 30 images over T01–T12 (+3 warm-up), second pass of two",
+ "gpu": "NVIDIA GeForce RTX 5080"
+}

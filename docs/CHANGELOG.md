@@ -1,5 +1,12 @@
 # 變更紀錄（CHANGELOG）
 
+## 2026-12-12｜issue #18 GPU 計時口徑統一
+
+執行者：Claude（實驗室主機，/loop）
+
+- 新增 `scripts/timing_reconcile.py`（呼叫補充 M、AB 原程式，AG 照原迴圈重做，同 30 張）與 `results/timing_reconcile.json`。RESULTS 補充 AH。
+- 71／75.1／79.8 ms 的差異來自：是否含遮罩載入（4.3 ms）、平均或中位數（約 3 ms）、裁切本身的成本（13 ms），以及每次執行約 ±3 ms 的變異。建議簡報統一寫「約 75 ms（約 13 FPS），含讀圖、不含遮罩產生」。
+
 ## 2026-12-12｜issue #17 混合系統條件執行計時
 
 執行者：Claude（實驗室主機，/loop）
