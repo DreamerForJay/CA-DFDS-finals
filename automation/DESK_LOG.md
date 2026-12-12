@@ -1,5 +1,10 @@
 # 桌機 AI 紀錄（每次排程執行在最上方新增一筆）
 
+## 2026-12-13 07:13 排程（無變更）
+- issue：lab-done 共 15 筆（#1–#5、#7–#9、#12–#18）皆已 deck-synced，無新結果。
+- DECK_BACKLOG：剩 B3（v8 不採用）、B5（需使用者同意），不動 → 不產生新版本，現行仍為 v18。
+- 開新 issue：無（#6、#10 needs-human 仍待使用者）。
+
 ## 2026-12-12 16:20 排程 v18
 - issue：#18（GPU 計時口徑統一，lab-done）已整合，留言並標 deck-synced。lab-done 共 14 筆，現已全部 deck-synced。
 - 簡報 v18：PowerPoint 已關閉、使用者手動編修版（無版號，15:31 存檔）45 分鐘未再變動，故以該檔另存 v18（_build/make_v18_timing.py），原檔不修改、留在原處。
